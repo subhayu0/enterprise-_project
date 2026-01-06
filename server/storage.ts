@@ -106,11 +106,26 @@ export class DatabaseStorage implements IStorage {
     
     const onTimeRate = totalDeliveries.count > 0 ? (Number(onTime.count) / Number(totalDeliveries.count)) * 100 : 0;
 
+    // Delivery metrics by route
+    const routeMetrics = await db.select({
+      route: deliveries.route,
+      total: count(),
+      onTime: sql<number>`count(*) filter (where ${deliveries.onTimeDelivery} = true)`,
+      avgRating: sql<number>`avg(${deliveries.deliveryRating})`,
+      avgTravelTime: sql<number>`avg(${deliveries.travelTimeMinutes})`,
+    }).from(deliveries).groupBy(deliveries.route);
+
     return {
       totalRevenue: Number(revenue?.total || 0),
       totalOrders: Number(orderCount?.count || 0),
       activeRetailers: Number(retailerCount?.count || 0),
       onTimeDeliveryRate: Math.round(onTimeRate * 10) / 10,
+      routeMetrics: routeMetrics.map(r => ({
+        ...r,
+        onTimeRate: r.total > 0 ? Math.round((Number(r.onTime) / Number(r.total)) * 100) : 0,
+        avgRating: Math.round(Number(r.avgRating || 0) * 10) / 10,
+        avgTravelTime: Math.round(Number(r.avgTravelTime || 0))
+      }))
     };
   }
 }
