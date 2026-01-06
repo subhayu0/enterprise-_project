@@ -1,38 +1,118 @@
-import { type User, type InsertUser } from "@shared/schema";
-import { randomUUID } from "crypto";
-
-// modify the interface with any CRUD methods
-// you might need
+import { db } from "./db";
+import {
+  products, retailers, orders, orderItems, deliveries, inventory,
+  type Product, type Retailer, type Order, type OrderItem, type Delivery, type Inventory
+} from "@shared/schema";
+import { eq, desc, count, sum, sql } from "drizzle-orm";
 
 export interface IStorage {
-  getUser(id: string): Promise<User | undefined>;
-  getUserByUsername(username: string): Promise<User | undefined>;
-  createUser(user: InsertUser): Promise<User>;
+  // Products
+  getProducts(): Promise<Product[]>;
+  getProduct(id: number): Promise<Product | undefined>;
+  insertProduct(product: any): Promise<void>;
+
+  // Retailers
+  getRetailers(): Promise<Retailer[]>;
+  getRetailer(id: number): Promise<Retailer | undefined>;
+  insertRetailer(retailer: any): Promise<void>;
+
+  // Orders
+  getOrders(): Promise<Order[]>;
+  getOrder(id: number): Promise<Order | undefined>;
+  getOrderItems(orderId: number): Promise<OrderItem[]>;
+  insertOrder(order: any): Promise<void>;
+  insertOrderItem(item: any): Promise<void>;
+
+  // Deliveries
+  getDeliveries(): Promise<Delivery[]>;
+  insertDelivery(delivery: any): Promise<void>;
+
+  // Inventory
+  getInventory(): Promise<Inventory[]>;
+  insertInventory(inv: any): Promise<void>;
+
+  // Stats
+  getStats(): Promise<any>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<string, User>;
-
-  constructor() {
-    this.users = new Map();
+export class DatabaseStorage implements IStorage {
+  // Products
+  async getProducts(): Promise<Product[]> {
+    return await db.select().from(products);
+  }
+  async getProduct(id: number): Promise<Product | undefined> {
+    const [p] = await db.select().from(products).where(eq(products.id, id));
+    return p;
+  }
+  async insertProduct(product: any): Promise<void> {
+    await db.insert(products).values(product).onConflictDoNothing();
   }
 
-  async getUser(id: string): Promise<User | undefined> {
-    return this.users.get(id);
+  // Retailers
+  async getRetailers(): Promise<Retailer[]> {
+    return await db.select().from(retailers);
+  }
+  async getRetailer(id: number): Promise<Retailer | undefined> {
+    const [r] = await db.select().from(retailers).where(eq(retailers.id, id));
+    return r;
+  }
+  async insertRetailer(retailer: any): Promise<void> {
+    await db.insert(retailers).values(retailer).onConflictDoNothing();
   }
 
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+  // Orders
+  async getOrders(): Promise<Order[]> {
+    return await db.select().from(orders).orderBy(desc(orders.orderDate));
+  }
+  async getOrder(id: number): Promise<Order | undefined> {
+    const [o] = await db.select().from(orders).where(eq(orders.id, id));
+    return o;
+  }
+  async getOrderItems(orderId: number): Promise<OrderItem[]> {
+    return await db.select().from(orderItems).where(eq(orderItems.orderId, orderId));
+  }
+  async insertOrder(order: any): Promise<void> {
+    await db.insert(orders).values(order).onConflictDoNothing();
+  }
+  async insertOrderItem(item: any): Promise<void> {
+    await db.insert(orderItems).values(item);
   }
 
-  async createUser(insertUser: InsertUser): Promise<User> {
-    const id = randomUUID();
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
+  // Deliveries
+  async getDeliveries(): Promise<Delivery[]> {
+    return await db.select().from(deliveries).orderBy(desc(deliveries.deliveryDate));
+  }
+  async insertDelivery(delivery: any): Promise<void> {
+    await db.insert(deliveries).values(delivery).onConflictDoNothing();
+  }
+
+  // Inventory
+  async getInventory(): Promise<Inventory[]> {
+    return await db.select().from(inventory);
+  }
+  async insertInventory(inv: any): Promise<void> {
+    await db.insert(inventory).values(inv).onConflictDoNothing();
+  }
+
+  // Stats
+  async getStats(): Promise<any> {
+    const [revenue] = await db.select({ total: sum(orders.finalAmount) }).from(orders);
+    const [orderCount] = await db.select({ count: count() }).from(orders);
+    const [retailerCount] = await db.select({ count: count() }).from(retailers).where(eq(retailers.isActive, true));
+    
+    // Simple calc for on time delivery
+    const [onTime] = await db.select({ count: count() }).from(deliveries).where(eq(deliveries.onTimeDelivery, true));
+    const [totalDeliveries] = await db.select({ count: count() }).from(deliveries);
+    
+    const onTimeRate = totalDeliveries.count > 0 ? (Number(onTime.count) / Number(totalDeliveries.count)) * 100 : 0;
+
+    return {
+      totalRevenue: Number(revenue?.total || 0),
+      totalOrders: Number(orderCount?.count || 0),
+      activeRetailers: Number(retailerCount?.count || 0),
+      onTimeDeliveryRate: Math.round(onTimeRate * 10) / 10,
+    };
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
