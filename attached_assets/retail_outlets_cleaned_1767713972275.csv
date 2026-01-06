@@ -1,0 +1,498 @@
+retailer_id,retailer_name,retailer_type,zone,locality,credit_limit_npr,payment_terms,monthly_potential_npr,order_frequency,operating_hours,daily_customers,established_date,is_active
+1,Kiosk 1,Kiosk,Kathmandu Central,Indra Chowk,49975,15 Days,4368,Weekly,8 AM - 8 PM,169,2025-03-30,TRUE
+2,School Canteen 2,School Canteen,Kathmandu Central,Thamel,78529,7 Days,24744,Weekly,8 AM - 8 PM,87,2023-11-23,TRUE
+3,General Store 3,General Store,Kathmandu Central,Thamel,75029,15 Days,9204,Weekly,8 AM - 8 PM,79,2023-08-01,TRUE
+4,Convenience Store 4,Convenience Store,Kathmandu Central,Lazimpat,124532,15 Days,26962,Alternate Day,6 AM - 10 PM,177,2025-04-16,TRUE
+5,Convenience Store 5,Convenience Store,Kathmandu Central,Thamel,72180,7 Days,97461,Alternate Day,6 AM - 10 PM,249,2024-06-20,TRUE
+6,Departmental Store 6,Departmental Store,Kathmandu Central,Durbar Marg,129402,15 Days,107419,Alternate Day,7 AM - 9 PM,429,2023-02-27,TRUE
+7,Departmental Store 7,Departmental Store,Kathmandu Central,New Road,463476,30 Days,151359,Alternate Day,7 AM - 9 PM,142,2021-01-09,TRUE
+8,Kiosk 8,Kiosk,Kathmandu Central,Thamel,39250,7 Days,4768,Weekly,8 AM - 8 PM,496,2025-04-29,TRUE
+9,Convenience Store 9,Convenience Store,Kathmandu Central,Indra Chowk,141248,Cash,28418,Alternate Day,6 AM - 10 PM,276,2021-10-02,TRUE
+10,General Store 10,General Store,Kathmandu Central,Durbar Marg,49077,7 Days,12464,Weekly,8 AM - 8 PM,448,2021-02-06,TRUE
+11,Convenience Store 11,Convenience Store,Kathmandu Central,Indra Chowk,65850,7 Days,76960,Alternate Day,6 AM - 10 PM,414,2024-02-01,TRUE
+12,General Store 12,General Store,Kathmandu Central,Thamel,35048,7 Days,13372,Weekly,8 AM - 8 PM,399,2025-03-28,TRUE
+13,General Store 13,General Store,Kathmandu Central,Lazimpat,44354,Cash,4520,Weekly,8 AM - 8 PM,157,2024-12-07,FALSE
+14,Supermarket 14,Supermarket,Kathmandu Central,Indra Chowk,151474,7 Days,385528,Daily,7 AM - 9 PM,354,2022-10-14,TRUE
+15,General Store 15,General Store,Kathmandu Central,Thamel,77134,7 Days,4044,Weekly,8 AM - 8 PM,397,2024-06-23,TRUE
+16,Restaurant/Cafe 16,Restaurant/Cafe,Kathmandu Central,Lazimpat,74756,7 Days,31368,Biweekly,8 AM - 8 PM,249,2021-02-17,TRUE
+17,General Store 17,General Store,Kathmandu Central,Asan,73145,15 Days,5952,Weekly,8 AM - 8 PM,144,2021-10-24,TRUE
+18,Departmental Store 18,Departmental Store,Kathmandu Central,Lazimpat,187833,15 Days,144612,Alternate Day,7 AM - 9 PM,440,2024-06-27,TRUE
+19,Convenience Store 19,Convenience Store,Kathmandu Central,New Road,91786,7 Days,88686,Alternate Day,6 AM - 10 PM,408,2022-09-11,TRUE
+20,General Store 20,General Store,Kathmandu Central,Asan,72713,Cash,6456,Weekly,8 AM - 8 PM,312,2022-03-09,TRUE
+21,Supermarket 21,Supermarket,Kathmandu Central,New Road,234055,15 Days,241228,Daily,7 AM - 9 PM,132,2021-02-27,TRUE
+22,General Store 22,General Store,Kathmandu Central,Durbar Marg,70072,7 Days,17872,Weekly,8 AM - 8 PM,97,2024-01-21,TRUE
+23,Convenience Store 23,Convenience Store,Kathmandu Central,Lazimpat,102393,Cash,33085,Alternate Day,6 AM - 10 PM,296,2022-03-20,TRUE
+24,Departmental Store 24,Departmental Store,Kathmandu Central,Asan,139974,15 Days,169065,Alternate Day,7 AM - 9 PM,742,2024-02-06,TRUE
+25,General Store 25,General Store,Kathmandu Central,Indra Chowk,78606,7 Days,13696,Weekly,8 AM - 8 PM,458,2021-08-14,TRUE
+26,School Canteen 26,School Canteen,Kathmandu Central,Thamel,52050,Cash,26000,Weekly,8 AM - 8 PM,310,2024-07-08,TRUE
+27,General Store 27,General Store,Kathmandu Central,Thamel,44557,7 Days,11992,Weekly,8 AM - 8 PM,531,2021-08-29,TRUE
+28,Kiosk 28,Kiosk,Kathmandu Central,Putalisadak,79452,7 Days,5752,Weekly,8 AM - 8 PM,344,2021-05-25,TRUE
+29,General Store 29,General Store,Kathmandu Central,Durbar Marg,54636,Cash,13092,Weekly,8 AM - 8 PM,151,2023-04-17,TRUE
+30,Departmental Store 30,Departmental Store,Kathmandu Central,Lazimpat,403988,7 Days,98332,Alternate Day,7 AM - 9 PM,156,2024-10-14,TRUE
+31,Supermarket 31,Supermarket,Kathmandu Central,New Road,286626,15 Days,499174,Daily,7 AM - 9 PM,465,2025-04-04,FALSE
+32,Departmental Store 32,Departmental Store,Kathmandu Central,Asan,249369,15 Days,179244,Alternate Day,7 AM - 9 PM,702,2023-07-08,TRUE
+33,Kiosk 33,Kiosk,Kathmandu Central,Asan,48831,Cash,5120,Weekly,8 AM - 8 PM,207,2024-07-03,TRUE
+34,Restaurant/Cafe 34,Restaurant/Cafe,Kathmandu Central,Asan,38024,Cash,33456,Biweekly,8 AM - 8 PM,279,2022-01-25,FALSE
+35,Restaurant/Cafe 35,Restaurant/Cafe,Kathmandu Central,Thamel,66542,15 Days,45080,Biweekly,8 AM - 8 PM,666,2022-10-16,TRUE
+36,Convenience Store 36,Convenience Store,Kathmandu Central,Durbar Marg,130199,7 Days,95810,Alternate Day,6 AM - 10 PM,208,2022-11-26,TRUE
+37,Convenience Store 37,Convenience Store,Kathmandu Central,Putalisadak,91755,15 Days,78468,Alternate Day,6 AM - 10 PM,163,2022-06-29,TRUE
+38,General Store 38,General Store,Kathmandu Central,Asan,39129,Cash,9384,Weekly,8 AM - 8 PM,604,2025-04-18,TRUE
+39,Convenience Store 39,Convenience Store,Kathmandu Central,Durbar Marg,136231,7 Days,56979,Alternate Day,6 AM - 10 PM,603,2023-11-04,TRUE
+40,School Canteen 40,School Canteen,Kathmandu Central,Asan,101756,7 Days,18864,Weekly,8 AM - 8 PM,360,2024-04-01,TRUE
+41,Departmental Store 41,Departmental Store,Kathmandu Central,Putalisadak,174553,7 Days,88504,Alternate Day,7 AM - 9 PM,72,2024-03-28,TRUE
+42,Convenience Store 42,Convenience Store,Kathmandu Central,Durbar Marg,92534,Cash,77974,Alternate Day,6 AM - 10 PM,460,2023-10-17,TRUE
+43,Supermarket 43,Supermarket,Kathmandu Central,Putalisadak,175418,15 Days,159536,Daily,7 AM - 9 PM,409,2021-12-28,TRUE
+44,Supermarket 44,Supermarket,Kathmandu Central,Putalisadak,358722,7 Days,156182,Daily,7 AM - 9 PM,463,2021-05-10,TRUE
+45,Kiosk 45,Kiosk,Kathmandu Central,Lazimpat,21435,Cash,4284,Weekly,8 AM - 8 PM,86,2022-09-12,TRUE
+46,Convenience Store 46,Convenience Store,Kathmandu Central,Indra Chowk,57491,Cash,88738,Alternate Day,6 AM - 10 PM,61,2022-11-22,TRUE
+47,General Store 47,General Store,Kathmandu Central,Durbar Marg,40953,Cash,16764,Weekly,8 AM - 8 PM,532,2021-11-11,FALSE
+48,Kiosk 48,Kiosk,Kathmandu Central,Indra Chowk,45338,7 Days,7000,Weekly,8 AM - 8 PM,56,2025-04-29,TRUE
+49,Convenience Store 49,Convenience Store,Kathmandu Central,Lazimpat,143106,7 Days,58578,Alternate Day,6 AM - 10 PM,75,2021-04-13,TRUE
+50,Kiosk 50,Kiosk,Kathmandu Central,Thamel,43650,15 Days,3584,Weekly,8 AM - 8 PM,480,2022-12-23,TRUE
+51,Convenience Store 51,Convenience Store,Kathmandu Central,New Road,128797,7 Days,67015,Alternate Day,6 AM - 10 PM,114,2023-01-30,FALSE
+52,Supermarket 52,Supermarket,Kathmandu Central,Putalisadak,153268,15 Days,297596,Daily,7 AM - 9 PM,492,2025-03-05,TRUE
+53,Convenience Store 53,Convenience Store,Kathmandu Central,Asan,55626,15 Days,86645,Alternate Day,6 AM - 10 PM,96,2022-02-27,TRUE
+54,Supermarket 54,Supermarket,Kathmandu Central,Thamel,444855,30 Days,390026,Daily,7 AM - 9 PM,385,2021-02-15,FALSE
+55,Convenience Store 55,Convenience Store,Kathmandu Central,Thamel,86444,Cash,69940,Alternate Day,6 AM - 10 PM,114,2021-01-23,TRUE
+56,General Store 56,General Store,Kathmandu Central,Indra Chowk,61652,15 Days,10236,Weekly,8 AM - 8 PM,436,2022-11-24,TRUE
+57,General Store 57,General Store,Kathmandu Central,Durbar Marg,31536,7 Days,19860,Weekly,8 AM - 8 PM,415,2023-12-24,TRUE
+58,General Store 58,General Store,Kathmandu Central,Lazimpat,25109,Cash,14192,Weekly,8 AM - 8 PM,393,2023-10-22,TRUE
+59,General Store 59,General Store,Kathmandu Central,Putalisadak,77617,Cash,12052,Weekly,8 AM - 8 PM,415,2021-03-31,TRUE
+60,Convenience Store 60,Convenience Store,Kathmandu Central,Putalisadak,91688,7 Days,52559,Alternate Day,6 AM - 10 PM,441,2023-04-10,TRUE
+61,Supermarket 61,Supermarket,Kathmandu Central,Thamel,139499,15 Days,419328,Daily,7 AM - 9 PM,193,2021-10-02,TRUE
+62,School Canteen 62,School Canteen,Kathmandu Central,New Road,124663,15 Days,36188,Weekly,8 AM - 8 PM,603,2025-05-26,TRUE
+63,Departmental Store 63,Departmental Store,Kathmandu Central,Durbar Marg,319724,15 Days,153829,Alternate Day,7 AM - 9 PM,364,2022-02-23,TRUE
+64,General Store 64,General Store,Kathmandu Central,New Road,23041,Cash,4420,Weekly,8 AM - 8 PM,531,2024-07-15,TRUE
+65,Supermarket 65,Supermarket,Kathmandu Central,Durbar Marg,217832,15 Days,402012,Daily,7 AM - 9 PM,628,2023-06-12,TRUE
+66,School Canteen 66,School Canteen,Kathmandu Central,Durbar Marg,75683,7 Days,33748,Weekly,8 AM - 8 PM,648,2025-05-21,TRUE
+67,General Store 67,General Store,Kathmandu Central,Durbar Marg,47961,7 Days,4084,Weekly,8 AM - 8 PM,78,2022-04-03,TRUE
+68,School Canteen 68,School Canteen,Kathmandu Central,Asan,65313,7 Days,20536,Weekly,8 AM - 8 PM,111,2021-10-11,TRUE
+69,Convenience Store 69,Convenience Store,Kathmandu Central,Durbar Marg,102579,Cash,88140,Alternate Day,6 AM - 10 PM,252,2024-07-23,TRUE
+70,General Store 70,General Store,Kathmandu Central,New Road,30181,7 Days,15844,Weekly,8 AM - 8 PM,129,2021-08-21,TRUE
+71,General Store 71,General Store,Kathmandu Central,Indra Chowk,34025,7 Days,7016,Weekly,8 AM - 8 PM,142,2022-01-13,TRUE
+72,General Store 72,General Store,Kathmandu East,Sinamangal,69310,7 Days,11908,Weekly,8 AM - 8 PM,453,2023-03-15,TRUE
+73,Convenience Store 73,Convenience Store,Kathmandu East,Battisputali,149259,7 Days,48256,Alternate Day,6 AM - 10 PM,154,2024-04-03,TRUE
+74,Convenience Store 74,Convenience Store,Kathmandu East,Battisputali,93585,15 Days,56966,Alternate Day,6 AM - 10 PM,311,2024-08-06,TRUE
+75,General Store 75,General Store,Kathmandu East,Sinamangal,72866,7 Days,17232,Weekly,8 AM - 8 PM,70,2022-11-29,TRUE
+76,School Canteen 76,School Canteen,Kathmandu East,Battisputali,73279,Cash,30292,Weekly,8 AM - 8 PM,477,2023-12-19,FALSE
+77,Convenience Store 77,Convenience Store,Kathmandu East,Sinamangal,94965,7 Days,65676,Alternate Day,6 AM - 10 PM,365,2024-05-12,TRUE
+78,General Store 78,General Store,Kathmandu East,Chabahil,55923,Cash,4516,Weekly,8 AM - 8 PM,194,2022-12-19,TRUE
+79,Convenience Store 79,Convenience Store,Kathmandu East,Jorpati,63760,7 Days,98059,Alternate Day,6 AM - 10 PM,213,2024-07-31,TRUE
+80,Convenience Store 80,Convenience Store,Kathmandu East,Boudha,94738,Cash,34177,Alternate Day,6 AM - 10 PM,170,2023-02-04,TRUE
+81,General Store 81,General Store,Kathmandu East,Battisputali,58663,15 Days,10824,Weekly,8 AM - 8 PM,362,2023-10-30,TRUE
+82,Convenience Store 82,Convenience Store,Kathmandu East,Jorpati,105204,7 Days,61542,Alternate Day,6 AM - 10 PM,214,2024-07-27,TRUE
+83,Restaurant/Cafe 83,Restaurant/Cafe,Kathmandu East,Battisputali,37774,7 Days,25936,Biweekly,8 AM - 8 PM,300,2022-10-14,TRUE
+84,Kiosk 84,Kiosk,Kathmandu East,Chabahil,67614,15 Days,7264,Weekly,8 AM - 8 PM,334,2022-08-07,TRUE
+85,General Store 85,General Store,Kathmandu East,Sinamangal,57946,Cash,15536,Weekly,8 AM - 8 PM,228,2022-01-14,TRUE
+86,Convenience Store 86,Convenience Store,Kathmandu East,Boudha,51239,Cash,95810,Alternate Day,6 AM - 10 PM,319,2021-10-06,FALSE
+87,General Store 87,General Store,Kathmandu East,Jorpati,23249,7 Days,7672,Weekly,8 AM - 8 PM,389,2024-12-28,TRUE
+88,Convenience Store 88,Convenience Store,Kathmandu East,Boudha,93753,7 Days,37583,Alternate Day,6 AM - 10 PM,468,2025-01-19,TRUE
+89,Convenience Store 89,Convenience Store,Kathmandu East,Sinamangal,98320,15 Days,94094,Alternate Day,6 AM - 10 PM,463,2025-02-03,TRUE
+90,Restaurant/Cafe 90,Restaurant/Cafe,Kathmandu East,Chabahil,49259,15 Days,19888,Biweekly,8 AM - 8 PM,351,2023-03-19,TRUE
+91,Departmental Store 91,Departmental Store,Kathmandu East,Sinamangal,258056,15 Days,157625,Alternate Day,7 AM - 9 PM,241,2023-10-31,FALSE
+92,General Store 92,General Store,Kathmandu East,Sinamangal,47208,7 Days,19312,Weekly,8 AM - 8 PM,373,2020-12-06,TRUE
+93,Convenience Store 93,Convenience Store,Kathmandu East,Jorpati,114965,7 Days,72189,Alternate Day,6 AM - 10 PM,328,2023-01-28,TRUE
+94,Convenience Store 94,Convenience Store,Kathmandu East,Chabahil,101924,7 Days,74438,Alternate Day,6 AM - 10 PM,248,2025-01-05,TRUE
+95,Convenience Store 95,Convenience Store,Kathmandu East,Chabahil,133360,7 Days,83200,Alternate Day,6 AM - 10 PM,340,2025-02-15,TRUE
+96,General Store 96,General Store,Kathmandu East,Boudha,45537,7 Days,15956,Weekly,8 AM - 8 PM,160,2024-07-04,TRUE
+97,General Store 97,General Store,Kathmandu East,Sinamangal,21177,Cash,6656,Weekly,8 AM - 8 PM,353,2021-10-19,TRUE
+98,General Store 98,General Store,Kathmandu East,Jorpati,45519,15 Days,13560,Weekly,8 AM - 8 PM,413,2022-12-19,TRUE
+99,Restaurant/Cafe 99,Restaurant/Cafe,Kathmandu East,Jorpati,61974,7 Days,47448,Biweekly,8 AM - 8 PM,173,2024-04-24,TRUE
+100,Departmental Store 100,Departmental Store,Kathmandu East,Battisputali,345900,7 Days,115466,Alternate Day,7 AM - 9 PM,430,2022-10-07,TRUE
+101,Convenience Store 101,Convenience Store,Kathmandu East,Jorpati,92652,7 Days,94575,Alternate Day,6 AM - 10 PM,193,2025-02-11,TRUE
+102,School Canteen 102,School Canteen,Kathmandu East,Chabahil,93596,15 Days,39148,Weekly,8 AM - 8 PM,399,2021-05-06,TRUE
+103,Restaurant/Cafe 103,Restaurant/Cafe,Kathmandu East,Sinamangal,23654,7 Days,30872,Biweekly,8 AM - 8 PM,494,2024-08-03,TRUE
+104,General Store 104,General Store,Kathmandu East,Chabahil,41675,7 Days,9596,Weekly,8 AM - 8 PM,96,2022-12-19,TRUE
+105,General Store 105,General Store,Kathmandu East,Sinamangal,43253,Cash,8972,Weekly,8 AM - 8 PM,58,2025-05-18,TRUE
+106,Convenience Store 106,Convenience Store,Kathmandu East,Boudha,121831,7 Days,88595,Alternate Day,6 AM - 10 PM,475,2021-10-19,TRUE
+107,School Canteen 107,School Canteen,Kathmandu East,Battisputali,57227,15 Days,25092,Weekly,8 AM - 8 PM,452,2022-09-08,TRUE
+108,Convenience Store 108,Convenience Store,Kathmandu East,Chabahil,67633,Cash,87984,Alternate Day,6 AM - 10 PM,199,2021-06-02,TRUE
+109,Convenience Store 109,Convenience Store,Kathmandu East,Jorpati,107993,Cash,38584,Alternate Day,6 AM - 10 PM,490,2021-11-27,TRUE
+110,Convenience Store 110,Convenience Store,Kathmandu East,Sinamangal,144018,7 Days,46501,Alternate Day,6 AM - 10 PM,216,2024-02-24,FALSE
+111,Supermarket 111,Supermarket,Kathmandu East,Jorpati,400611,15 Days,162266,Daily,7 AM - 9 PM,337,2022-02-22,TRUE
+112,Convenience Store 112,Convenience Store,Kathmandu East,Sinamangal,123379,Cash,26936,Alternate Day,6 AM - 10 PM,428,2022-05-30,TRUE
+113,Supermarket 113,Supermarket,Kathmandu East,Chabahil,426459,15 Days,226538,Daily,7 AM - 9 PM,477,2021-02-15,TRUE
+114,Convenience Store 114,Convenience Store,Kathmandu East,Boudha,123794,Cash,65793,Alternate Day,6 AM - 10 PM,128,2021-11-22,TRUE
+115,Supermarket 115,Supermarket,Kathmandu East,Battisputali,225541,30 Days,375024,Daily,7 AM - 9 PM,335,2025-02-01,TRUE
+116,General Store 116,General Store,Kathmandu East,Battisputali,67556,7 Days,11472,Weekly,8 AM - 8 PM,352,2022-08-15,TRUE
+117,General Store 117,General Store,Kathmandu East,Chabahil,79446,Cash,15836,Weekly,8 AM - 8 PM,449,2022-09-21,TRUE
+118,Convenience Store 118,Convenience Store,Kathmandu East,Battisputali,105922,15 Days,87425,Alternate Day,6 AM - 10 PM,409,2021-12-03,TRUE
+119,Restaurant/Cafe 119,Restaurant/Cafe,Kathmandu East,Sinamangal,33395,Cash,44296,Biweekly,8 AM - 8 PM,280,2023-03-20,TRUE
+120,Restaurant/Cafe 120,Restaurant/Cafe,Kathmandu East,Battisputali,39169,Cash,32448,Biweekly,8 AM - 8 PM,200,2025-02-03,TRUE
+121,Convenience Store 121,Convenience Store,Kathmandu East,Boudha,80682,Cash,58448,Alternate Day,6 AM - 10 PM,274,2021-06-27,TRUE
+122,Restaurant/Cafe 122,Restaurant/Cafe,Kathmandu East,Jorpati,44981,15 Days,29520,Biweekly,8 AM - 8 PM,150,2024-09-26,TRUE
+123,Departmental Store 123,Departmental Store,Kathmandu East,Boudha,356677,15 Days,166205,Alternate Day,7 AM - 9 PM,248,2022-01-04,TRUE
+124,School Canteen 124,School Canteen,Kathmandu East,Jorpati,144031,15 Days,32172,Weekly,8 AM - 8 PM,448,2021-06-29,TRUE
+125,Convenience Store 125,Convenience Store,Kathmandu East,Jorpati,122909,7 Days,102791,Alternate Day,6 AM - 10 PM,315,2021-02-17,TRUE
+126,General Store 126,General Store,Kathmandu East,Chabahil,73411,7 Days,4376,Weekly,8 AM - 8 PM,159,2024-06-26,TRUE
+127,Convenience Store 127,Convenience Store,Kathmandu East,Jorpati,85298,15 Days,51480,Alternate Day,6 AM - 10 PM,190,2022-04-13,TRUE
+128,General Store 128,General Store,Kathmandu East,Battisputali,36920,15 Days,16600,Weekly,8 AM - 8 PM,493,2022-07-27,FALSE
+129,General Store 129,General Store,Kathmandu East,Sinamangal,28734,15 Days,7380,Weekly,8 AM - 8 PM,365,2024-03-07,TRUE
+130,Convenience Store 130,Convenience Store,Kathmandu East,Boudha,142822,7 Days,99268,Alternate Day,6 AM - 10 PM,378,2024-06-17,TRUE
+131,Kiosk 131,Kiosk,Kathmandu East,Sinamangal,46526,Cash,6316,Weekly,8 AM - 8 PM,132,2022-05-01,TRUE
+132,School Canteen 132,School Canteen,Kathmandu East,Jorpati,56406,Cash,13596,Weekly,8 AM - 8 PM,309,2020-12-01,TRUE
+133,Convenience Store 133,Convenience Store,Kathmandu East,Battisputali,91779,7 Days,68796,Alternate Day,6 AM - 10 PM,173,2024-04-01,TRUE
+134,Supermarket 134,Supermarket,Kathmandu East,Battisputali,157022,15 Days,278018,Daily,7 AM - 9 PM,56,2024-12-24,TRUE
+135,Restaurant/Cafe 135,Restaurant/Cafe,Kathmandu East,Sinamangal,58908,15 Days,33160,Biweekly,8 AM - 8 PM,232,2024-05-07,TRUE
+136,General Store 136,General Store,Kathmandu East,Sinamangal,43177,Cash,18168,Weekly,8 AM - 8 PM,472,2022-12-09,TRUE
+137,Supermarket 137,Supermarket,Kathmandu East,Boudha,213132,7 Days,321880,Daily,7 AM - 9 PM,266,2023-07-26,TRUE
+138,Supermarket 138,Supermarket,Kathmandu East,Battisputali,235870,30 Days,286936,Daily,7 AM - 9 PM,232,2023-09-07,TRUE
+139,Convenience Store 139,Convenience Store,Kathmandu East,Battisputali,87487,7 Days,75855,Alternate Day,6 AM - 10 PM,276,2021-05-29,TRUE
+140,Convenience Store 140,Convenience Store,Kathmandu East,Boudha,103352,7 Days,26208,Alternate Day,6 AM - 10 PM,568,2025-01-19,TRUE
+141,Supermarket 141,Supermarket,Kathmandu East,Chabahil,320169,7 Days,349258,Daily,7 AM - 9 PM,493,2024-10-08,TRUE
+142,General Store 142,General Store,Kathmandu East,Boudha,69927,7 Days,15092,Weekly,8 AM - 8 PM,153,2022-10-15,TRUE
+143,Departmental Store 143,Departmental Store,Kathmandu West,Thankot,130111,15 Days,144079,Alternate Day,7 AM - 9 PM,150,2022-07-31,TRUE
+144,Supermarket 144,Supermarket,Kathmandu West,Balkhu,369932,7 Days,434148,Daily,7 AM - 9 PM,201,2022-07-22,FALSE
+145,School Canteen 145,School Canteen,Kathmandu West,Kalimati,60142,15 Days,13460,Weekly,8 AM - 8 PM,485,2024-04-24,TRUE
+146,School Canteen 146,School Canteen,Kathmandu West,Balkhu,78138,Cash,21956,Weekly,8 AM - 8 PM,399,2021-08-21,TRUE
+147,General Store 147,General Store,Kathmandu West,Swayambhu,43888,7 Days,8984,Weekly,8 AM - 8 PM,409,2022-11-19,FALSE
+148,General Store 148,General Store,Kathmandu West,Balkhu,31824,7 Days,11308,Weekly,8 AM - 8 PM,127,2020-11-29,TRUE
+149,General Store 149,General Store,Kathmandu West,Kalimati,66857,Cash,12784,Weekly,8 AM - 8 PM,396,2021-04-07,TRUE
+150,General Store 150,General Store,Kathmandu West,Swayambhu,49921,Cash,6088,Weekly,8 AM - 8 PM,322,2022-11-04,TRUE
+151,Supermarket 151,Supermarket,Kathmandu West,Balkhu,285165,15 Days,292942,Daily,7 AM - 9 PM,163,2023-03-30,TRUE
+152,Departmental Store 152,Departmental Store,Kathmandu West,Swayambhu,455615,7 Days,60905,Alternate Day,7 AM - 9 PM,454,2025-01-26,TRUE
+153,Restaurant/Cafe 153,Restaurant/Cafe,Kathmandu West,Kalanki,57643,7 Days,22048,Biweekly,8 AM - 8 PM,198,2021-07-07,TRUE
+154,Kiosk 154,Kiosk,Kathmandu West,Swayambhu,62719,Cash,2808,Weekly,8 AM - 8 PM,199,2024-10-05,TRUE
+155,General Store 155,General Store,Kathmandu West,Thankot,39921,Cash,7076,Weekly,8 AM - 8 PM,485,2024-08-18,FALSE
+156,General Store 156,General Store,Kathmandu West,Swayambhu,77804,7 Days,13300,Weekly,8 AM - 8 PM,238,2021-08-20,TRUE
+157,Convenience Store 157,Convenience Store,Kathmandu West,Balkhu,131942,Cash,57980,Alternate Day,6 AM - 10 PM,157,2021-08-06,TRUE
+158,General Store 158,General Store,Kathmandu West,Kalimati,76505,15 Days,18908,Weekly,8 AM - 8 PM,413,2021-11-20,TRUE
+159,Convenience Store 159,Convenience Store,Kathmandu West,Balkhu,71727,15 Days,50115,Alternate Day,6 AM - 10 PM,59,2021-06-29,TRUE
+160,General Store 160,General Store,Kathmandu West,Balkhu,31329,Cash,15936,Weekly,8 AM - 8 PM,442,2024-01-14,TRUE
+161,Restaurant/Cafe 161,Restaurant/Cafe,Kathmandu West,Kalimati,30805,7 Days,36664,Biweekly,8 AM - 8 PM,63,2021-06-16,TRUE
+162,General Store 162,General Store,Kathmandu West,Balkhu,44286,7 Days,8056,Weekly,8 AM - 8 PM,260,2022-04-29,TRUE
+163,Convenience Store 163,Convenience Store,Kathmandu West,Swayambhu,68313,7 Days,39169,Alternate Day,6 AM - 10 PM,342,2021-04-26,TRUE
+164,Convenience Store 164,Convenience Store,Kathmandu West,Kalimati,142197,Cash,102583,Alternate Day,6 AM - 10 PM,478,2022-07-19,TRUE
+165,Restaurant/Cafe 165,Restaurant/Cafe,Kathmandu West,Thankot,49197,Cash,40688,Biweekly,8 AM - 8 PM,385,2023-06-30,TRUE
+166,General Store 166,General Store,Kathmandu West,Kalimati,36029,7 Days,6372,Weekly,8 AM - 8 PM,237,2025-03-29,TRUE
+167,General Store 167,General Store,Kathmandu West,Balkhu,32693,Cash,6652,Weekly,8 AM - 8 PM,79,2021-09-28,TRUE
+168,School Canteen 168,School Canteen,Kathmandu West,Balkhu,107775,Cash,31340,Weekly,8 AM - 8 PM,162,2022-02-06,TRUE
+169,Convenience Store 169,Convenience Store,Kathmandu West,Kalanki,134730,7 Days,32175,Alternate Day,6 AM - 10 PM,362,2022-08-12,TRUE
+170,Convenience Store 170,Convenience Store,Kathmandu West,Swayambhu,99811,Cash,102323,Alternate Day,6 AM - 10 PM,448,2021-01-26,TRUE
+171,Convenience Store 171,Convenience Store,Kathmandu West,Kalanki,53471,Cash,36868,Alternate Day,6 AM - 10 PM,110,2025-01-10,TRUE
+172,Supermarket 172,Supermarket,Kathmandu West,Kalanki,237469,15 Days,502216,Daily,7 AM - 9 PM,414,2023-11-12,TRUE
+173,Convenience Store 173,Convenience Store,Kathmandu West,Kalimati,131906,15 Days,86788,Alternate Day,6 AM - 10 PM,470,2025-04-09,TRUE
+174,Departmental Store 174,Departmental Store,Kathmandu West,Swayambhu,345317,7 Days,179621,Alternate Day,7 AM - 9 PM,280,2021-10-17,TRUE
+175,General Store 175,General Store,Kathmandu West,Kalanki,63619,Cash,11444,Weekly,8 AM - 8 PM,223,2021-08-09,TRUE
+176,School Canteen 176,School Canteen,Kathmandu West,Kalanki,95603,Cash,39472,Weekly,8 AM - 8 PM,413,2023-09-18,TRUE
+177,Convenience Store 177,Convenience Store,Kathmandu West,Balkhu,84742,7 Days,68783,Alternate Day,6 AM - 10 PM,443,2021-07-04,TRUE
+178,General Store 178,General Store,Kathmandu West,Thankot,69733,Cash,10316,Weekly,8 AM - 8 PM,277,2020-11-27,TRUE
+179,Departmental Store 179,Departmental Store,Kathmandu West,Kalanki,409443,15 Days,60957,Alternate Day,7 AM - 9 PM,56,2022-05-30,TRUE
+180,Supermarket 180,Supermarket,Kathmandu West,Balkhu,166707,15 Days,275366,Daily,7 AM - 9 PM,248,2021-06-08,TRUE
+181,School Canteen 181,School Canteen,Kathmandu West,Kalanki,70644,15 Days,21444,Weekly,8 AM - 8 PM,118,2022-03-30,TRUE
+182,Convenience Store 182,Convenience Store,Kathmandu West,Kalanki,68322,15 Days,30810,Alternate Day,6 AM - 10 PM,433,2024-03-09,TRUE
+183,Convenience Store 183,Convenience Store,Kathmandu West,Swayambhu,141006,7 Days,33761,Alternate Day,6 AM - 10 PM,130,2021-01-12,TRUE
+184,General Store 184,General Store,Kathmandu West,Balkhu,66760,7 Days,13880,Weekly,8 AM - 8 PM,66,2020-12-06,TRUE
+185,General Store 185,General Store,Kathmandu West,Kalanki,67945,Cash,7408,Weekly,8 AM - 8 PM,71,2022-04-18,TRUE
+186,Supermarket 186,Supermarket,Kathmandu West,Balkhu,169286,15 Days,425074,Daily,7 AM - 9 PM,473,2021-10-18,TRUE
+187,General Store 187,General Store,Kathmandu West,Balkhu,54622,Cash,14432,Weekly,8 AM - 8 PM,440,2024-08-24,TRUE
+188,Convenience Store 188,Convenience Store,Kathmandu West,Swayambhu,80933,Cash,101062,Alternate Day,6 AM - 10 PM,262,2025-03-10,TRUE
+189,Restaurant/Cafe 189,Restaurant/Cafe,Kathmandu West,Balkhu,76700,7 Days,36384,Biweekly,8 AM - 8 PM,333,2022-07-13,TRUE
+190,General Store 190,General Store,Kathmandu West,Balkhu,62951,7 Days,8268,Weekly,8 AM - 8 PM,276,2023-04-15,TRUE
+191,General Store 191,General Store,Kathmandu West,Balkhu,33489,7 Days,9800,Weekly,8 AM - 8 PM,356,2023-04-10,TRUE
+192,General Store 192,General Store,Kathmandu West,Swayambhu,53243,7 Days,9280,Weekly,8 AM - 8 PM,134,2022-05-28,TRUE
+193,Convenience Store 193,Convenience Store,Kathmandu West,Kalimati,56971,7 Days,85319,Alternate Day,6 AM - 10 PM,435,2023-04-14,TRUE
+194,Convenience Store 194,Convenience Store,Kathmandu West,Balkhu,129473,15 Days,50674,Alternate Day,6 AM - 10 PM,466,2024-10-20,TRUE
+195,Convenience Store 195,Convenience Store,Kathmandu West,Thankot,67071,Cash,73970,Alternate Day,6 AM - 10 PM,415,2023-12-01,TRUE
+196,School Canteen 196,School Canteen,Kathmandu West,Kalanki,75150,Cash,19640,Weekly,8 AM - 8 PM,207,2024-09-01,TRUE
+197,Kiosk 197,Kiosk,Kathmandu West,Kalimati,46170,Cash,2984,Weekly,8 AM - 8 PM,374,2021-02-17,TRUE
+198,Supermarket 198,Supermarket,Kathmandu West,Swayambhu,255289,30 Days,422786,Daily,7 AM - 9 PM,238,2021-04-19,TRUE
+199,Restaurant/Cafe 199,Restaurant/Cafe,Kathmandu West,Kalimati,20645,7 Days,35920,Biweekly,8 AM - 8 PM,262,2021-12-25,TRUE
+200,Restaurant/Cafe 200,Restaurant/Cafe,Kathmandu West,Kalimati,24079,Cash,38784,Biweekly,8 AM - 8 PM,267,2024-11-19,TRUE
+201,General Store 201,General Store,Kathmandu West,Kalimati,65096,7 Days,13416,Weekly,8 AM - 8 PM,363,2022-05-25,TRUE
+202,General Store 202,General Store,Kathmandu West,Kalanki,26980,7 Days,14668,Weekly,8 AM - 8 PM,320,2022-11-09,TRUE
+203,School Canteen 203,School Canteen,Kathmandu West,Kalimati,51089,7 Days,30312,Weekly,8 AM - 8 PM,205,2022-06-22,TRUE
+204,Restaurant/Cafe 204,Restaurant/Cafe,Kathmandu West,Swayambhu,75296,Cash,42640,Biweekly,8 AM - 8 PM,240,2021-01-06,TRUE
+205,General Store 205,General Store,Kathmandu West,Thankot,26370,Cash,9344,Weekly,8 AM - 8 PM,351,2024-02-23,TRUE
+206,Restaurant/Cafe 206,Restaurant/Cafe,Kathmandu West,Swayambhu,49516,7 Days,30056,Biweekly,8 AM - 8 PM,183,2021-11-30,TRUE
+207,Convenience Store 207,Convenience Store,Kathmandu West,Kalimati,65223,Cash,59761,Alternate Day,6 AM - 10 PM,377,2023-06-26,TRUE
+208,Kiosk 208,Kiosk,Kathmandu West,Balkhu,28787,7 Days,3120,Weekly,8 AM - 8 PM,319,2024-12-25,FALSE
+209,Supermarket 209,Supermarket,Kathmandu West,Kalanki,115282,30 Days,206596,Daily,7 AM - 9 PM,250,2024-08-17,TRUE
+210,Kiosk 210,Kiosk,Kathmandu West,Kalanki,31002,7 Days,7592,Weekly,8 AM - 8 PM,324,2022-10-28,TRUE
+211,Convenience Store 211,Convenience Store,Kathmandu West,Thankot,129676,Cash,61399,Alternate Day,6 AM - 10 PM,335,2024-09-05,TRUE
+212,General Store 212,General Store,Kathmandu West,Kalanki,66733,Cash,8904,Weekly,8 AM - 8 PM,492,2024-06-28,TRUE
+213,Supermarket 213,Supermarket,Kathmandu West,Swayambhu,281211,30 Days,496262,Daily,7 AM - 9 PM,174,2020-12-18,TRUE
+214,Convenience Store 214,Convenience Store,Kathmandu South,Satdobato,124813,Cash,58227,Alternate Day,6 AM - 10 PM,84,2023-04-10,FALSE
+215,Restaurant/Cafe 215,Restaurant/Cafe,Kathmandu South,Satdobato,70500,Cash,22392,Biweekly,8 AM - 8 PM,221,2022-08-19,TRUE
+216,Departmental Store 216,Departmental Store,Kathmandu South,Kupondole,191170,7 Days,171184,Alternate Day,7 AM - 9 PM,114,2022-07-31,TRUE
+217,General Store 217,General Store,Kathmandu South,Kupondole,26581,7 Days,18636,Weekly,8 AM - 8 PM,64,2023-08-08,TRUE
+218,General Store 218,General Store,Kathmandu South,Satdobato,44370,7 Days,10292,Weekly,8 AM - 8 PM,206,2024-11-30,TRUE
+219,General Store 219,General Store,Kathmandu South,Kupondole,53539,7 Days,9716,Weekly,8 AM - 8 PM,116,2023-01-25,TRUE
+220,Convenience Store 220,Convenience Store,Kathmandu South,Pulchowk,61190,7 Days,97240,Alternate Day,6 AM - 10 PM,136,2021-11-19,TRUE
+221,Supermarket 221,Supermarket,Kathmandu South,Satdobato,448939,7 Days,456274,Daily,7 AM - 9 PM,185,2021-04-28,TRUE
+222,Kiosk 222,Kiosk,Kathmandu South,Satdobato,62604,7 Days,5008,Weekly,8 AM - 8 PM,191,2021-10-21,TRUE
+223,General Store 223,General Store,Kathmandu South,Patan,26796,Cash,6800,Weekly,8 AM - 8 PM,421,2022-12-29,TRUE
+224,Supermarket 224,Supermarket,Kathmandu South,Kupondole,458182,15 Days,138840,Daily,7 AM - 9 PM,241,2024-07-14,TRUE
+225,Supermarket 225,Supermarket,Kathmandu South,Patan,282024,7 Days,272038,Daily,7 AM - 9 PM,108,2021-02-25,TRUE
+226,Convenience Store 226,Convenience Store,Kathmandu South,Patan,72054,7 Days,84396,Alternate Day,6 AM - 10 PM,235,2022-12-03,TRUE
+227,Convenience Store 227,Convenience Store,Kathmandu South,Patan,94199,7 Days,73983,Alternate Day,6 AM - 10 PM,145,2024-02-27,TRUE
+228,Convenience Store 228,Convenience Store,Kathmandu South,Satdobato,118847,7 Days,69836,Alternate Day,6 AM - 10 PM,299,2021-05-12,TRUE
+229,General Store 229,General Store,Kathmandu South,Satdobato,75726,Cash,6904,Weekly,8 AM - 8 PM,389,2023-01-29,TRUE
+230,General Store 230,General Store,Kathmandu South,Patan,44995,Cash,6372,Weekly,8 AM - 8 PM,345,2024-04-11,TRUE
+231,Departmental Store 231,Departmental Store,Kathmandu South,Kupondole,255378,30 Days,87126,Alternate Day,7 AM - 9 PM,307,2022-10-12,TRUE
+232,General Store 232,General Store,Kathmandu South,Pulchowk,30058,Cash,11984,Weekly,8 AM - 8 PM,259,2023-11-12,TRUE
+233,General Store 233,General Store,Kathmandu South,Kupondole,37154,7 Days,16620,Weekly,8 AM - 8 PM,166,2021-03-12,TRUE
+234,Restaurant/Cafe 234,Restaurant/Cafe,Kathmandu South,Jawalakhel,33392,7 Days,44064,Biweekly,8 AM - 8 PM,561,2024-10-05,TRUE
+235,General Store 235,General Store,Kathmandu South,Jawalakhel,58244,15 Days,8944,Weekly,8 AM - 8 PM,211,2024-10-17,TRUE
+236,Restaurant/Cafe 236,Restaurant/Cafe,Kathmandu South,Kupondole,30516,7 Days,21040,Biweekly,8 AM - 8 PM,148,2021-06-05,TRUE
+237,Convenience Store 237,Convenience Store,Kathmandu South,Jawalakhel,112493,Cash,68367,Alternate Day,6 AM - 10 PM,404,2021-05-14,TRUE
+238,General Store 238,General Store,Kathmandu South,Patan,23134,Cash,12280,Weekly,8 AM - 8 PM,116,2023-07-26,TRUE
+239,General Store 239,General Store,Kathmandu South,Kupondole,40384,Cash,11772,Weekly,8 AM - 8 PM,489,2022-11-07,TRUE
+240,Supermarket 240,Supermarket,Kathmandu South,Patan,324448,7 Days,197756,Daily,7 AM - 9 PM,247,2022-01-18,TRUE
+241,General Store 241,General Store,Kathmandu South,Pulchowk,64014,7 Days,10008,Weekly,8 AM - 8 PM,444,2023-03-03,TRUE
+242,Restaurant/Cafe 242,Restaurant/Cafe,Kathmandu South,Jawalakhel,31951,7 Days,41592,Biweekly,8 AM - 8 PM,444,2022-07-08,TRUE
+243,Supermarket 243,Supermarket,Kathmandu South,Satdobato,404503,15 Days,218790,Daily,7 AM - 9 PM,124,2023-11-18,TRUE
+244,Supermarket 244,Supermarket,Kathmandu South,Pulchowk,303199,15 Days,375674,Daily,7 AM - 9 PM,311,2025-01-23,TRUE
+245,Convenience Store 245,Convenience Store,Kathmandu South,Satdobato,52169,Cash,54236,Alternate Day,6 AM - 10 PM,173,2022-07-04,TRUE
+246,General Store 246,General Store,Kathmandu South,Kupondole,26344,Cash,13664,Weekly,8 AM - 8 PM,108,2024-03-23,TRUE
+247,Supermarket 247,Supermarket,Kathmandu South,Kupondole,127716,15 Days,214136,Daily,7 AM - 9 PM,446,2023-07-24,TRUE
+248,Convenience Store 248,Convenience Store,Kathmandu South,Pulchowk,114386,15 Days,99749,Alternate Day,6 AM - 10 PM,158,2021-01-22,TRUE
+249,General Store 249,General Store,Kathmandu South,Kupondole,46132,15 Days,5196,Weekly,8 AM - 8 PM,373,2021-03-27,TRUE
+250,General Store 250,General Store,Kathmandu South,Satdobato,75778,7 Days,7632,Weekly,8 AM - 8 PM,188,2022-09-05,TRUE
+251,Kiosk 251,Kiosk,Kathmandu South,Kupondole,77169,Cash,2412,Weekly,8 AM - 8 PM,201,2023-04-27,TRUE
+252,School Canteen 252,School Canteen,Kathmandu South,Kupondole,130388,7 Days,14624,Weekly,8 AM - 8 PM,423,2025-03-25,TRUE
+253,General Store 253,General Store,Kathmandu South,Satdobato,23630,Cash,16844,Weekly,8 AM - 8 PM,295,2024-04-28,TRUE
+254,Supermarket 254,Supermarket,Kathmandu South,Kupondole,166093,30 Days,475930,Daily,7 AM - 9 PM,66,2022-12-27,TRUE
+255,Kiosk 255,Kiosk,Kathmandu South,Kupondole,76115,7 Days,5452,Weekly,8 AM - 8 PM,232,2021-12-23,TRUE
+256,Convenience Store 256,Convenience Store,Kathmandu South,Pulchowk,112154,7 Days,88387,Alternate Day,6 AM - 10 PM,291,2021-04-30,TRUE
+257,Kiosk 257,Kiosk,Kathmandu South,Jawalakhel,41083,15 Days,5084,Weekly,8 AM - 8 PM,254,2022-06-21,FALSE
+258,Supermarket 258,Supermarket,Kathmandu South,Satdobato,370160,30 Days,191984,Daily,7 AM - 9 PM,401,2023-02-08,TRUE
+259,Departmental Store 259,Departmental Store,Kathmandu South,Pulchowk,221668,15 Days,170742,Alternate Day,7 AM - 9 PM,336,2023-06-08,TRUE
+260,Departmental Store 260,Departmental Store,Kathmandu South,Pulchowk,218325,7 Days,90389,Alternate Day,7 AM - 9 PM,175,2024-08-24,TRUE
+261,Restaurant/Cafe 261,Restaurant/Cafe,Kathmandu South,Pulchowk,69847,15 Days,22472,Biweekly,8 AM - 8 PM,352,2022-02-26,FALSE
+262,General Store 262,General Store,Kathmandu South,Patan,31590,Cash,6164,Weekly,8 AM - 8 PM,136,2021-10-20,TRUE
+263,School Canteen 263,School Canteen,Kathmandu South,Satdobato,136156,15 Days,19068,Weekly,8 AM - 8 PM,237,2022-04-02,TRUE
+264,Departmental Store 264,Departmental Store,Kathmandu South,Pulchowk,438113,15 Days,93275,Alternate Day,7 AM - 9 PM,339,2022-10-29,TRUE
+265,General Store 265,General Store,Kathmandu South,Pulchowk,39810,Cash,18620,Weekly,8 AM - 8 PM,237,2021-10-22,TRUE
+266,Supermarket 266,Supermarket,Kathmandu South,Jawalakhel,442951,15 Days,280176,Daily,7 AM - 9 PM,339,2021-07-24,TRUE
+267,Supermarket 267,Supermarket,Kathmandu South,Jawalakhel,216185,15 Days,476424,Daily,7 AM - 9 PM,556,2024-01-06,TRUE
+268,General Store 268,General Store,Kathmandu South,Pulchowk,56469,7 Days,15120,Weekly,8 AM - 8 PM,344,2024-07-11,TRUE
+269,Convenience Store 269,Convenience Store,Kathmandu South,Satdobato,84324,7 Days,93236,Alternate Day,6 AM - 10 PM,330,2023-06-02,TRUE
+270,School Canteen 270,School Canteen,Kathmandu South,Jawalakhel,130905,7 Days,34300,Weekly,8 AM - 8 PM,236,2024-12-19,TRUE
+271,General Store 271,General Store,Kathmandu South,Kupondole,28244,Cash,13820,Weekly,8 AM - 8 PM,79,2023-06-25,TRUE
+272,Departmental Store 272,Departmental Store,Kathmandu South,Jawalakhel,436907,15 Days,130598,Alternate Day,7 AM - 9 PM,464,2024-06-08,TRUE
+273,Convenience Store 273,Convenience Store,Kathmandu South,Patan,139678,Cash,98280,Alternate Day,6 AM - 10 PM,477,2022-03-07,TRUE
+274,General Store 274,General Store,Kathmandu South,Patan,47990,15 Days,8444,Weekly,8 AM - 8 PM,568,2024-05-03,TRUE
+275,School Canteen 275,School Canteen,Kathmandu South,Satdobato,91627,Cash,30912,Weekly,8 AM - 8 PM,196,2025-01-11,TRUE
+276,Convenience Store 276,Convenience Store,Kathmandu South,Kupondole,66209,7 Days,36634,Alternate Day,6 AM - 10 PM,226,2024-11-11,TRUE
+277,Kiosk 277,Kiosk,Kathmandu South,Satdobato,63408,7 Days,3880,Weekly,8 AM - 8 PM,466,2023-09-04,TRUE
+278,Supermarket 278,Supermarket,Kathmandu South,Satdobato,243252,15 Days,136084,Daily,7 AM - 9 PM,466,2021-02-18,TRUE
+279,Kiosk 279,Kiosk,Kathmandu South,Patan,29821,7 Days,4128,Weekly,8 AM - 8 PM,312,2021-10-19,TRUE
+280,Convenience Store 280,Convenience Store,Kathmandu South,Kupondole,75599,7 Days,99736,Alternate Day,6 AM - 10 PM,195,2024-10-13,TRUE
+281,Supermarket 281,Supermarket,Kathmandu South,Patan,102257,30 Days,415480,Daily,7 AM - 9 PM,96,2022-12-12,TRUE
+282,General Store 282,General Store,Kathmandu South,Pulchowk,73045,7 Days,7804,Weekly,8 AM - 8 PM,149,2023-09-15,TRUE
+283,Supermarket 283,Supermarket,Kathmandu South,Patan,118135,15 Days,363142,Daily,7 AM - 9 PM,387,2022-08-05,TRUE
+284,General Store 284,General Store,Kathmandu South,Satdobato,36923,7 Days,14140,Weekly,8 AM - 8 PM,114,2024-06-06,TRUE
+285,Supermarket 285,Supermarket,Kathmandu North,Budhanilkantha,388816,30 Days,239538,Daily,7 AM - 9 PM,102,2022-06-25,TRUE
+286,General Store 286,General Store,Kathmandu North,Budhanilkantha,40132,Cash,16692,Weekly,8 AM - 8 PM,386,2023-01-11,TRUE
+287,Supermarket 287,Supermarket,Kathmandu North,Maharajgunj,282885,30 Days,183664,Daily,7 AM - 9 PM,421,2021-02-18,TRUE
+288,Restaurant/Cafe 288,Restaurant/Cafe,Kathmandu North,Tokha,39643,7 Days,30216,Biweekly,8 AM - 8 PM,168,2022-03-05,TRUE
+289,Convenience Store 289,Convenience Store,Kathmandu North,Baluwatar,52745,7 Days,76258,Alternate Day,6 AM - 10 PM,219,2024-12-04,TRUE
+290,Supermarket 290,Supermarket,Kathmandu North,Tokha,455718,15 Days,235638,Daily,7 AM - 9 PM,202,2025-04-25,TRUE
+291,Convenience Store 291,Convenience Store,Kathmandu North,Budhanilkantha,70093,7 Days,99411,Alternate Day,6 AM - 10 PM,422,2024-01-30,TRUE
+292,Restaurant/Cafe 292,Restaurant/Cafe,Kathmandu North,Maharajgunj,40936,15 Days,29656,Biweekly,8 AM - 8 PM,274,2022-09-18,TRUE
+293,General Store 293,General Store,Kathmandu North,Tokha,77987,Cash,6460,Weekly,8 AM - 8 PM,206,2023-09-26,TRUE
+294,General Store 294,General Store,Kathmandu North,Baluwatar,59382,7 Days,8964,Weekly,8 AM - 8 PM,153,2024-04-30,TRUE
+295,General Store 295,General Store,Kathmandu North,Baluwatar,32721,15 Days,17608,Weekly,8 AM - 8 PM,77,2024-08-23,TRUE
+296,Convenience Store 296,Convenience Store,Kathmandu North,Baluwatar,110614,15 Days,57317,Alternate Day,6 AM - 10 PM,74,2021-07-10,TRUE
+297,Convenience Store 297,Convenience Store,Kathmandu North,Budhanilkantha,105751,15 Days,70603,Alternate Day,6 AM - 10 PM,400,2021-06-22,TRUE
+298,Restaurant/Cafe 298,Restaurant/Cafe,Kathmandu North,Maharajgunj,43091,Cash,37384,Biweekly,8 AM - 8 PM,237,2021-01-16,TRUE
+299,School Canteen 299,School Canteen,Kathmandu North,Tokha,61033,15 Days,19104,Weekly,8 AM - 8 PM,133,2024-06-01,TRUE
+300,Supermarket 300,Supermarket,Kathmandu North,Tokha,258117,30 Days,180596,Daily,7 AM - 9 PM,273,2021-01-12,TRUE
+301,Kiosk 301,Kiosk,Kathmandu North,Tokha,64605,7 Days,4388,Weekly,8 AM - 8 PM,127,2023-06-14,TRUE
+302,General Store 302,General Store,Kathmandu North,Maharajgunj,57853,7 Days,10164,Weekly,8 AM - 8 PM,477,2024-01-21,TRUE
+303,Restaurant/Cafe 303,Restaurant/Cafe,Kathmandu North,Baluwatar,26474,7 Days,31040,Biweekly,8 AM - 8 PM,400,2021-04-03,FALSE
+304,Convenience Store 304,Convenience Store,Kathmandu North,Maharajgunj,75851,7 Days,61659,Alternate Day,6 AM - 10 PM,139,2024-03-08,TRUE
+305,Convenience Store 305,Convenience Store,Kathmandu North,Budhanilkantha,113761,7 Days,37297,Alternate Day,6 AM - 10 PM,203,2021-07-14,TRUE
+306,School Canteen 306,School Canteen,Kathmandu North,Maharajgunj,78001,15 Days,17184,Weekly,8 AM - 8 PM,294,2023-01-31,FALSE
+307,School Canteen 307,School Canteen,Kathmandu North,Budhanilkantha,68793,7 Days,12028,Weekly,8 AM - 8 PM,143,2023-02-15,TRUE
+308,School Canteen 308,School Canteen,Kathmandu North,Baluwatar,143783,7 Days,23204,Weekly,8 AM - 8 PM,135,2022-06-25,TRUE
+309,Supermarket 309,Supermarket,Kathmandu North,Budhanilkantha,239227,15 Days,223158,Daily,7 AM - 9 PM,304,2024-12-08,TRUE
+310,Restaurant/Cafe 310,Restaurant/Cafe,Kathmandu North,Baluwatar,38753,7 Days,41104,Biweekly,8 AM - 8 PM,140,2023-03-30,TRUE
+311,Supermarket 311,Supermarket,Kathmandu North,Maharajgunj,445740,7 Days,161096,Daily,7 AM - 9 PM,314,2021-05-27,TRUE
+312,Departmental Store 312,Departmental Store,Kathmandu North,Maharajgunj,298784,15 Days,100659,Alternate Day,7 AM - 9 PM,376,2022-09-21,TRUE
+313,Supermarket 313,Supermarket,Kathmandu North,Maharajgunj,103696,15 Days,432172,Daily,7 AM - 9 PM,255,2022-07-22,TRUE
+314,Convenience Store 314,Convenience Store,Kathmandu North,Baluwatar,132612,7 Days,67106,Alternate Day,6 AM - 10 PM,498,2025-02-03,TRUE
+315,Restaurant/Cafe 315,Restaurant/Cafe,Kathmandu North,Baluwatar,72851,Cash,47280,Biweekly,8 AM - 8 PM,154,2022-01-27,TRUE
+316,Restaurant/Cafe 316,Restaurant/Cafe,Kathmandu North,Budhanilkantha,46536,7 Days,34240,Biweekly,8 AM - 8 PM,305,2023-08-16,TRUE
+317,General Store 317,General Store,Kathmandu North,Baluwatar,30521,Cash,19816,Weekly,8 AM - 8 PM,237,2024-11-10,TRUE
+318,Departmental Store 318,Departmental Store,Kathmandu North,Baluwatar,369956,30 Days,111241,Alternate Day,7 AM - 9 PM,411,2025-03-05,TRUE
+319,Convenience Store 319,Convenience Store,Kathmandu North,Budhanilkantha,89464,Cash,44083,Alternate Day,6 AM - 10 PM,152,2021-01-27,TRUE
+320,Supermarket 320,Supermarket,Kathmandu North,Baluwatar,425497,30 Days,137020,Daily,7 AM - 9 PM,434,2023-06-21,TRUE
+321,Restaurant/Cafe 321,Restaurant/Cafe,Kathmandu North,Maharajgunj,50908,Cash,40856,Biweekly,8 AM - 8 PM,53,2024-08-11,TRUE
+322,General Store 322,General Store,Kathmandu North,Baluwatar,43155,15 Days,5112,Weekly,8 AM - 8 PM,400,2024-09-16,TRUE
+323,General Store 323,General Store,Kathmandu North,Budhanilkantha,23832,7 Days,6796,Weekly,8 AM - 8 PM,406,2023-07-18,TRUE
+324,Convenience Store 324,Convenience Store,Kathmandu North,Budhanilkantha,103459,15 Days,99242,Alternate Day,6 AM - 10 PM,391,2023-02-04,TRUE
+325,General Store 325,General Store,Kathmandu North,Maharajgunj,39624,7 Days,11952,Weekly,8 AM - 8 PM,363,2024-07-26,TRUE
+326,Restaurant/Cafe 326,Restaurant/Cafe,Kathmandu North,Baluwatar,50106,Cash,13640,Biweekly,8 AM - 8 PM,428,2022-06-22,TRUE
+327,Kiosk 327,Kiosk,Kathmandu North,Baluwatar,25141,7 Days,2848,Weekly,8 AM - 8 PM,290,2024-08-29,TRUE
+328,General Store 328,General Store,Kathmandu North,Tokha,67135,Cash,5768,Weekly,8 AM - 8 PM,303,2023-12-24,TRUE
+329,General Store 329,General Store,Kathmandu North,Tokha,47128,7 Days,15328,Weekly,8 AM - 8 PM,485,2022-04-19,TRUE
+330,School Canteen 330,School Canteen,Kathmandu North,Tokha,52800,7 Days,35808,Weekly,8 AM - 8 PM,100,2022-05-19,TRUE
+331,Restaurant/Cafe 331,Restaurant/Cafe,Kathmandu North,Baluwatar,40238,7 Days,39952,Biweekly,8 AM - 8 PM,50,2022-08-25,TRUE
+332,School Canteen 332,School Canteen,Kathmandu North,Tokha,69873,Cash,31432,Weekly,8 AM - 8 PM,122,2022-03-20,TRUE
+333,General Store 333,General Store,Kathmandu North,Budhanilkantha,21538,7 Days,17632,Weekly,8 AM - 8 PM,125,2024-12-04,TRUE
+334,General Store 334,General Store,Kathmandu North,Budhanilkantha,59874,Cash,9988,Weekly,8 AM - 8 PM,81,2023-01-15,TRUE
+335,Convenience Store 335,Convenience Store,Kathmandu North,Maharajgunj,74618,Cash,50791,Alternate Day,6 AM - 10 PM,127,2023-02-22,TRUE
+336,Restaurant/Cafe 336,Restaurant/Cafe,Kathmandu North,Maharajgunj,34211,7 Days,39088,Biweekly,8 AM - 8 PM,439,2022-12-21,TRUE
+337,General Store 337,General Store,Kathmandu North,Budhanilkantha,38624,7 Days,9904,Weekly,8 AM - 8 PM,439,2022-09-01,TRUE
+338,Restaurant/Cafe 338,Restaurant/Cafe,Kathmandu North,Maharajgunj,78002,Cash,34104,Biweekly,8 AM - 8 PM,92,2021-05-07,TRUE
+339,General Store 339,General Store,Kathmandu North,Baluwatar,47798,15 Days,10148,Weekly,8 AM - 8 PM,420,2024-07-19,TRUE
+340,Convenience Store 340,Convenience Store,Kathmandu North,Baluwatar,61889,15 Days,65806,Alternate Day,6 AM - 10 PM,259,2024-01-14,TRUE
+341,Supermarket 341,Supermarket,Kathmandu North,Budhanilkantha,187051,15 Days,213122,Daily,7 AM - 9 PM,438,2021-10-29,TRUE
+342,Departmental Store 342,Departmental Store,Kathmandu North,Budhanilkantha,241880,15 Days,130559,Alternate Day,7 AM - 9 PM,167,2022-12-22,TRUE
+343,Convenience Store 343,Convenience Store,Kathmandu North,Baluwatar,131938,Cash,88673,Alternate Day,6 AM - 10 PM,499,2023-11-16,TRUE
+344,Kiosk 344,Kiosk,Kathmandu North,Baluwatar,23765,7 Days,3560,Weekly,8 AM - 8 PM,63,2024-10-25,TRUE
+345,School Canteen 345,School Canteen,Kathmandu North,Baluwatar,72931,Cash,35644,Weekly,8 AM - 8 PM,251,2024-06-01,FALSE
+346,Supermarket 346,Supermarket,Kathmandu North,Budhanilkantha,329577,7 Days,290160,Daily,7 AM - 9 PM,107,2021-09-17,FALSE
+347,General Store 347,General Store,Kathmandu North,Tokha,64505,7 Days,9964,Weekly,8 AM - 8 PM,268,2022-01-16,TRUE
+348,General Store 348,General Store,Kathmandu North,Tokha,52088,Cash,11304,Weekly,8 AM - 8 PM,173,2023-10-20,TRUE
+349,Supermarket 349,Supermarket,Kathmandu North,Maharajgunj,422854,7 Days,455156,Daily,7 AM - 9 PM,279,2025-05-08,TRUE
+350,Supermarket 350,Supermarket,Kathmandu North,Baluwatar,161842,7 Days,464958,Daily,7 AM - 9 PM,371,2021-06-20,TRUE
+351,School Canteen 351,School Canteen,Kathmandu North,Tokha,84510,7 Days,17224,Weekly,8 AM - 8 PM,401,2023-11-15,TRUE
+352,General Store 352,General Store,Kathmandu North,Maharajgunj,71707,15 Days,13220,Weekly,8 AM - 8 PM,114,2023-10-11,TRUE
+353,Convenience Store 353,Convenience Store,Kathmandu North,Maharajgunj,98442,15 Days,87841,Alternate Day,6 AM - 10 PM,454,2022-12-19,TRUE
+354,General Store 354,General Store,Kathmandu North,Tokha,73272,7 Days,12112,Weekly,8 AM - 8 PM,418,2024-07-31,TRUE
+355,Convenience Store 355,Convenience Store,Kathmandu North,Baluwatar,115618,Cash,50960,Alternate Day,6 AM - 10 PM,122,2021-12-14,TRUE
+356,School Canteen 356,School Canteen,Bhaktapur,Suryabinayak,123903,Cash,33140,Weekly,8 AM - 8 PM,419,2025-04-04,TRUE
+357,Departmental Store 357,Departmental Store,Bhaktapur,Bhaktapur Durbar Square,359480,15 Days,99788,Alternate Day,7 AM - 9 PM,460,2022-11-25,TRUE
+358,General Store 358,General Store,Bhaktapur,Bhaktapur Durbar Square,45640,7 Days,12868,Weekly,8 AM - 8 PM,217,2025-04-19,TRUE
+359,Restaurant/Cafe 359,Restaurant/Cafe,Bhaktapur,Changunarayan,50131,Cash,34272,Biweekly,8 AM - 8 PM,118,2024-08-02,TRUE
+360,Supermarket 360,Supermarket,Bhaktapur,Bhaktapur Durbar Square,481873,15 Days,421252,Daily,7 AM - 9 PM,210,2024-07-01,TRUE
+361,Convenience Store 361,Convenience Store,Bhaktapur,Thimi,141785,15 Days,43693,Alternate Day,6 AM - 10 PM,324,2022-02-25,TRUE
+362,General Store 362,General Store,Bhaktapur,Suryabinayak,30626,7 Days,11972,Weekly,8 AM - 8 PM,425,2023-10-03,TRUE
+363,Supermarket 363,Supermarket,Bhaktapur,Suryabinayak,123248,15 Days,318240,Daily,7 AM - 9 PM,156,2024-08-06,TRUE
+364,Convenience Store 364,Convenience Store,Bhaktapur,Suryabinayak,142708,Cash,87672,Alternate Day,6 AM - 10 PM,236,2023-01-26,TRUE
+365,Restaurant/Cafe 365,Restaurant/Cafe,Bhaktapur,Thimi,25307,7 Days,17928,Biweekly,8 AM - 8 PM,469,2021-11-29,TRUE
+366,School Canteen 366,School Canteen,Bhaktapur,Suryabinayak,74417,Cash,12248,Weekly,8 AM - 8 PM,188,2022-02-04,TRUE
+367,General Store 367,General Store,Bhaktapur,Thimi,56412,7 Days,7496,Weekly,8 AM - 8 PM,373,2022-09-13,TRUE
+368,School Canteen 368,School Canteen,Bhaktapur,Suryabinayak,126709,7 Days,35492,Weekly,8 AM - 8 PM,151,2022-07-01,TRUE
+369,General Store 369,General Store,Bhaktapur,Bhaktapur Durbar Square,55529,7 Days,15628,Weekly,8 AM - 8 PM,158,2024-07-29,TRUE
+370,Supermarket 370,Supermarket,Bhaktapur,Bhaktapur Durbar Square,228128,30 Days,135070,Daily,7 AM - 9 PM,332,2024-07-20,TRUE
+371,Convenience Store 371,Convenience Store,Bhaktapur,Bhaktapur Durbar Square,76489,7 Days,77051,Alternate Day,6 AM - 10 PM,360,2023-12-01,TRUE
+372,School Canteen 372,School Canteen,Bhaktapur,Suryabinayak,116736,15 Days,29636,Weekly,8 AM - 8 PM,146,2022-12-29,TRUE
+373,Convenience Store 373,Convenience Store,Bhaktapur,Thimi,109500,Cash,59722,Alternate Day,6 AM - 10 PM,474,2023-09-06,TRUE
+374,Departmental Store 374,Departmental Store,Bhaktapur,Changunarayan,321135,7 Days,142584,Alternate Day,7 AM - 9 PM,334,2021-12-12,TRUE
+375,Convenience Store 375,Convenience Store,Bhaktapur,Suryabinayak,82115,7 Days,85670,Alternate Day,6 AM - 10 PM,94,2021-07-03,TRUE
+376,Restaurant/Cafe 376,Restaurant/Cafe,Bhaktapur,Bhaktapur Durbar Square,61605,Cash,36712,Biweekly,8 AM - 8 PM,295,2024-08-12,TRUE
+377,General Store 377,General Store,Bhaktapur,Changunarayan,27081,Cash,5992,Weekly,8 AM - 8 PM,187,2022-08-12,TRUE
+378,Supermarket 378,Supermarket,Bhaktapur,Suryabinayak,472251,15 Days,316628,Daily,7 AM - 9 PM,296,2021-01-26,TRUE
+379,Convenience Store 379,Convenience Store,Bhaktapur,Thimi,53453,7 Days,84591,Alternate Day,6 AM - 10 PM,412,2021-03-17,TRUE
+380,School Canteen 380,School Canteen,Bhaktapur,Bhaktapur Durbar Square,99170,7 Days,20968,Weekly,8 AM - 8 PM,224,2022-08-30,TRUE
+381,General Store 381,General Store,Bhaktapur,Thimi,57004,7 Days,15220,Weekly,8 AM - 8 PM,142,2024-10-01,TRUE
+382,General Store 382,General Store,Bhaktapur,Changunarayan,47964,7 Days,15888,Weekly,8 AM - 8 PM,393,2021-10-30,TRUE
+383,Supermarket 383,Supermarket,Bhaktapur,Suryabinayak,292816,30 Days,263276,Daily,7 AM - 9 PM,152,2023-02-27,TRUE
+384,General Store 384,General Store,Bhaktapur,Thimi,77594,7 Days,11152,Weekly,8 AM - 8 PM,78,2024-04-07,TRUE
+385,Departmental Store 385,Departmental Store,Bhaktapur,Suryabinayak,336187,15 Days,172744,Alternate Day,7 AM - 9 PM,370,2022-05-07,TRUE
+386,Restaurant/Cafe 386,Restaurant/Cafe,Bhaktapur,Thimi,45963,Cash,35952,Biweekly,8 AM - 8 PM,248,2023-06-10,TRUE
+387,Restaurant/Cafe 387,Restaurant/Cafe,Bhaktapur,Bhaktapur Durbar Square,49100,Cash,45872,Biweekly,8 AM - 8 PM,79,2025-04-01,TRUE
+388,Departmental Store 388,Departmental Store,Bhaktapur,Changunarayan,403297,30 Days,100347,Alternate Day,7 AM - 9 PM,253,2023-05-08,TRUE
+389,Kiosk 389,Kiosk,Bhaktapur,Changunarayan,50835,15 Days,5296,Weekly,8 AM - 8 PM,131,2023-02-14,TRUE
+390,Kiosk 390,Kiosk,Bhaktapur,Changunarayan,42463,7 Days,2880,Weekly,8 AM - 8 PM,270,2024-07-09,TRUE
+391,Convenience Store 391,Convenience Store,Bhaktapur,Changunarayan,95095,Cash,60073,Alternate Day,6 AM - 10 PM,109,2023-02-05,TRUE
+392,School Canteen 392,School Canteen,Bhaktapur,Thimi,114925,15 Days,25224,Weekly,8 AM - 8 PM,305,2023-11-14,TRUE
+393,General Store 393,General Store,Bhaktapur,Suryabinayak,75612,7 Days,18300,Weekly,8 AM - 8 PM,458,2022-03-25,TRUE
+394,General Store 394,General Store,Bhaktapur,Changunarayan,52172,15 Days,11412,Weekly,8 AM - 8 PM,363,2021-03-26,TRUE
+395,General Store 395,General Store,Bhaktapur,Changunarayan,61003,Cash,18448,Weekly,8 AM - 8 PM,141,2021-11-16,TRUE
+396,Convenience Store 396,Convenience Store,Bhaktapur,Suryabinayak,143583,7 Days,62062,Alternate Day,6 AM - 10 PM,326,2021-01-09,TRUE
+397,Restaurant/Cafe 397,Restaurant/Cafe,Bhaktapur,Bhaktapur Durbar Square,46069,Cash,41160,Biweekly,8 AM - 8 PM,219,2021-05-20,TRUE
+398,Convenience Store 398,Convenience Store,Bhaktapur,Changunarayan,66999,Cash,93314,Alternate Day,6 AM - 10 PM,286,2022-10-16,TRUE
+399,Restaurant/Cafe 399,Restaurant/Cafe,Bhaktapur,Suryabinayak,63307,Cash,47920,Biweekly,8 AM - 8 PM,130,2023-12-31,TRUE
+400,General Store 400,General Store,Bhaktapur,Thimi,65713,7 Days,17556,Weekly,8 AM - 8 PM,433,2025-03-27,TRUE
+401,Convenience Store 401,Convenience Store,Bhaktapur,Suryabinayak,62226,Cash,68809,Alternate Day,6 AM - 10 PM,222,2024-12-23,TRUE
+402,Convenience Store 402,Convenience Store,Bhaktapur,Thimi,77526,7 Days,100165,Alternate Day,6 AM - 10 PM,256,2024-05-05,TRUE
+403,Kiosk 403,Kiosk,Bhaktapur,Changunarayan,45939,Cash,3356,Weekly,8 AM - 8 PM,77,2024-05-01,TRUE
+404,Convenience Store 404,Convenience Store,Bhaktapur,Suryabinayak,130764,15 Days,84500,Alternate Day,6 AM - 10 PM,128,2021-03-09,TRUE
+405,Restaurant/Cafe 405,Restaurant/Cafe,Bhaktapur,Changunarayan,22103,15 Days,14920,Biweekly,8 AM - 8 PM,281,2024-02-28,FALSE
+406,Restaurant/Cafe 406,Restaurant/Cafe,Bhaktapur,Suryabinayak,35623,15 Days,31024,Biweekly,8 AM - 8 PM,430,2021-02-04,TRUE
+407,Kiosk 407,Kiosk,Bhaktapur,Thimi,53724,15 Days,5192,Weekly,8 AM - 8 PM,110,2024-02-25,TRUE
+408,General Store 408,General Store,Bhaktapur,Thimi,48302,7 Days,17884,Weekly,8 AM - 8 PM,418,2023-03-17,TRUE
+409,Convenience Store 409,Convenience Store,Bhaktapur,Thimi,75525,7 Days,85839,Alternate Day,6 AM - 10 PM,340,2023-10-08,TRUE
+410,School Canteen 410,School Canteen,Bhaktapur,Suryabinayak,102656,Cash,15964,Weekly,8 AM - 8 PM,232,2024-11-02,TRUE
+411,Supermarket 411,Supermarket,Bhaktapur,Thimi,186724,15 Days,426088,Daily,7 AM - 9 PM,74,2025-03-21,FALSE
+412,School Canteen 412,School Canteen,Bhaktapur,Thimi,86289,Cash,36868,Weekly,8 AM - 8 PM,202,2021-11-05,TRUE
+413,Restaurant/Cafe 413,Restaurant/Cafe,Bhaktapur,Thimi,25741,7 Days,32696,Biweekly,8 AM - 8 PM,364,2022-12-09,FALSE
+414,Kiosk 414,Kiosk,Bhaktapur,Changunarayan,50453,7 Days,6544,Weekly,8 AM - 8 PM,215,2022-07-25,TRUE
+415,General Store 415,General Store,Bhaktapur,Suryabinayak,39610,15 Days,10360,Weekly,8 AM - 8 PM,425,2024-02-12,TRUE
+416,General Store 416,General Store,Bhaktapur,Thimi,70600,7 Days,6280,Weekly,8 AM - 8 PM,231,2024-02-25,TRUE
+417,School Canteen 417,School Canteen,Bhaktapur,Thimi,89104,Cash,18712,Weekly,8 AM - 8 PM,455,2022-10-28,TRUE
+418,Departmental Store 418,Departmental Store,Bhaktapur,Suryabinayak,497745,7 Days,66755,Alternate Day,7 AM - 9 PM,108,2022-06-26,TRUE
+419,General Store 419,General Store,Bhaktapur,Changunarayan,76541,7 Days,12852,Weekly,8 AM - 8 PM,233,2025-02-27,TRUE
+420,Convenience Store 420,Convenience Store,Bhaktapur,Bhaktapur Durbar Square,141056,7 Days,62257,Alternate Day,6 AM - 10 PM,487,2021-02-16,TRUE
+421,Supermarket 421,Supermarket,Bhaktapur,Thimi,114995,7 Days,316550,Daily,7 AM - 9 PM,463,2023-08-27,TRUE
+422,Convenience Store 422,Convenience Store,Bhaktapur,Suryabinayak,128653,Cash,102258,Alternate Day,6 AM - 10 PM,94,2022-10-16,TRUE
+423,Convenience Store 423,Convenience Store,Bhaktapur,Bhaktapur Durbar Square,138151,15 Days,69251,Alternate Day,6 AM - 10 PM,468,2024-11-30,TRUE
+424,Departmental Store 424,Departmental Store,Bhaktapur,Thimi,152446,15 Days,140062,Alternate Day,7 AM - 9 PM,256,2023-09-29,TRUE
+425,Supermarket 425,Supermarket,Bhaktapur,Changunarayan,490452,15 Days,279500,Daily,7 AM - 9 PM,322,2022-06-05,TRUE
+426,Convenience Store 426,Convenience Store,Bhaktapur,Suryabinayak,84314,Cash,40222,Alternate Day,6 AM - 10 PM,339,2023-04-26,TRUE
+427,Convenience Store 427,Convenience Store,Lalitpur,Jhamsikhel,147183,7 Days,86567,Alternate Day,6 AM - 10 PM,133,2023-10-22,TRUE
+428,Convenience Store 428,Convenience Store,Lalitpur,Kumaripati,140221,Cash,28483,Alternate Day,6 AM - 10 PM,399,2023-11-07,TRUE
+429,Convenience Store 429,Convenience Store,Lalitpur,Sanepa,107980,Cash,39468,Alternate Day,6 AM - 10 PM,150,2022-05-14,TRUE
+430,School Canteen 430,School Canteen,Lalitpur,Jhamsikhel,139462,7 Days,28424,Weekly,8 AM - 8 PM,145,2022-01-30,TRUE
+431,General Store 431,General Store,Lalitpur,Kumaripati,75211,Cash,16732,Weekly,8 AM - 8 PM,392,2022-03-16,TRUE
+432,Kiosk 432,Kiosk,Lalitpur,Jhamsikhel,57688,Cash,7848,Weekly,8 AM - 8 PM,233,2024-10-14,TRUE
+433,School Canteen 433,School Canteen,Lalitpur,Jhamsikhel,78018,7 Days,32268,Weekly,8 AM - 8 PM,448,2025-02-11,TRUE
+434,General Store 434,General Store,Lalitpur,Lagankhel,63856,15 Days,16412,Weekly,8 AM - 8 PM,197,2022-01-02,TRUE
+435,General Store 435,General Store,Lalitpur,Sanepa,20446,7 Days,19660,Weekly,8 AM - 8 PM,260,2024-03-10,TRUE
+436,Restaurant/Cafe 436,Restaurant/Cafe,Lalitpur,Jhamsikhel,31151,7 Days,26640,Biweekly,8 AM - 8 PM,394,2024-10-16,TRUE
+437,Convenience Store 437,Convenience Store,Lalitpur,Sanepa,117568,7 Days,42276,Alternate Day,6 AM - 10 PM,126,2022-08-15,TRUE
+438,Restaurant/Cafe 438,Restaurant/Cafe,Lalitpur,Ekantakuna,42523,15 Days,24592,Biweekly,8 AM - 8 PM,382,2022-02-02,TRUE
+439,General Store 439,General Store,Lalitpur,Ekantakuna,36436,15 Days,11028,Weekly,8 AM - 8 PM,180,2021-12-14,TRUE
+440,Departmental Store 440,Departmental Store,Lalitpur,Lagankhel,426053,15 Days,141115,Alternate Day,7 AM - 9 PM,367,2024-11-24,TRUE
+441,Convenience Store 441,Convenience Store,Lalitpur,Jhamsikhel,136402,Cash,102531,Alternate Day,6 AM - 10 PM,226,2023-02-21,TRUE
+442,School Canteen 442,School Canteen,Lalitpur,Ekantakuna,69800,Cash,32984,Weekly,8 AM - 8 PM,303,2023-06-03,TRUE
+443,Convenience Store 443,Convenience Store,Lalitpur,Ekantakuna,103772,7 Days,60918,Alternate Day,6 AM - 10 PM,482,2024-08-25,TRUE
+444,Convenience Store 444,Convenience Store,Lalitpur,Ekantakuna,95536,Cash,77584,Alternate Day,6 AM - 10 PM,322,2022-06-11,TRUE
+445,Departmental Store 445,Departmental Store,Lalitpur,Kumaripati,297742,15 Days,194194,Alternate Day,7 AM - 9 PM,278,2021-03-29,TRUE
+446,School Canteen 446,School Canteen,Lalitpur,Jhamsikhel,126533,7 Days,14884,Weekly,8 AM - 8 PM,335,2023-01-08,TRUE
+447,Convenience Store 447,Convenience Store,Lalitpur,Jhamsikhel,145402,Cash,47411,Alternate Day,6 AM - 10 PM,473,2021-04-28,TRUE
+448,Departmental Store 448,Departmental Store,Lalitpur,Jhamsikhel,335998,7 Days,190099,Alternate Day,7 AM - 9 PM,466,2024-07-24,TRUE
+449,Kiosk 449,Kiosk,Lalitpur,Ekantakuna,55554,Cash,6484,Weekly,8 AM - 8 PM,337,2025-01-08,TRUE
+450,Supermarket 450,Supermarket,Lalitpur,Sanepa,324135,30 Days,344838,Daily,7 AM - 9 PM,317,2021-09-21,TRUE
+451,Convenience Store 451,Convenience Store,Lalitpur,Kumaripati,78810,Cash,60606,Alternate Day,6 AM - 10 PM,322,2021-04-14,TRUE
+452,General Store 452,General Store,Lalitpur,Lagankhel,77767,15 Days,17912,Weekly,8 AM - 8 PM,391,2022-10-25,TRUE
+453,School Canteen 453,School Canteen,Lalitpur,Kumaripati,120453,7 Days,35324,Weekly,8 AM - 8 PM,276,2021-08-02,TRUE
+454,Supermarket 454,Supermarket,Lalitpur,Kumaripati,420961,7 Days,371228,Daily,7 AM - 9 PM,408,2023-07-30,TRUE
+455,General Store 455,General Store,Lalitpur,Ekantakuna,64993,15 Days,10292,Weekly,8 AM - 8 PM,420,2021-12-07,TRUE
+456,Convenience Store 456,Convenience Store,Lalitpur,Kumaripati,127475,7 Days,53365,Alternate Day,6 AM - 10 PM,107,2021-10-24,TRUE
+457,Convenience Store 457,Convenience Store,Lalitpur,Ekantakuna,121762,Cash,94965,Alternate Day,6 AM - 10 PM,287,2023-03-24,TRUE
+458,Convenience Store 458,Convenience Store,Lalitpur,Sanepa,105755,15 Days,91819,Alternate Day,6 AM - 10 PM,419,2022-12-10,TRUE
+459,Convenience Store 459,Convenience Store,Lalitpur,Ekantakuna,53358,15 Days,44174,Alternate Day,6 AM - 10 PM,74,2021-03-15,TRUE
+460,Convenience Store 460,Convenience Store,Lalitpur,Jhamsikhel,100248,7 Days,42965,Alternate Day,6 AM - 10 PM,409,2022-07-29,TRUE
+461,Convenience Store 461,Convenience Store,Lalitpur,Kumaripati,69738,7 Days,58643,Alternate Day,6 AM - 10 PM,212,2024-02-23,TRUE
+462,Convenience Store 462,Convenience Store,Lalitpur,Jhamsikhel,148262,Cash,57174,Alternate Day,6 AM - 10 PM,189,2021-04-24,TRUE
+463,Convenience Store 463,Convenience Store,Lalitpur,Sanepa,76177,15 Days,87945,Alternate Day,6 AM - 10 PM,198,2022-09-16,TRUE
+464,Restaurant/Cafe 464,Restaurant/Cafe,Lalitpur,Lagankhel,26589,7 Days,28352,Biweekly,8 AM - 8 PM,343,2022-03-18,TRUE
+465,Supermarket 465,Supermarket,Lalitpur,Sanepa,125464,15 Days,419354,Daily,7 AM - 9 PM,162,2023-01-04,TRUE
+466,School Canteen 466,School Canteen,Lalitpur,Ekantakuna,75105,15 Days,31024,Weekly,8 AM - 8 PM,263,2023-01-07,TRUE
+467,Departmental Store 467,Departmental Store,Lalitpur,Jhamsikhel,241449,30 Days,109720,Alternate Day,7 AM - 9 PM,249,2024-01-11,TRUE
+468,School Canteen 468,School Canteen,Lalitpur,Jhamsikhel,110652,7 Days,18864,Weekly,8 AM - 8 PM,105,2024-03-11,FALSE
+469,Convenience Store 469,Convenience Store,Lalitpur,Sanepa,80266,7 Days,62387,Alternate Day,6 AM - 10 PM,409,2023-03-01,TRUE
+470,General Store 470,General Store,Lalitpur,Ekantakuna,24006,7 Days,10500,Weekly,8 AM - 8 PM,496,2022-10-11,TRUE
+471,Restaurant/Cafe 471,Restaurant/Cafe,Lalitpur,Jhamsikhel,49277,Cash,32032,Biweekly,8 AM - 8 PM,235,2021-03-31,TRUE
+472,Supermarket 472,Supermarket,Lalitpur,Sanepa,215584,15 Days,274508,Daily,7 AM - 9 PM,150,2025-02-06,TRUE
+473,Supermarket 473,Supermarket,Lalitpur,Jhamsikhel,434517,30 Days,167674,Daily,7 AM - 9 PM,258,2025-05-06,TRUE
+474,Convenience Store 474,Convenience Store,Lalitpur,Sanepa,109993,Cash,101036,Alternate Day,6 AM - 10 PM,386,2024-01-18,TRUE
+475,Restaurant/Cafe 475,Restaurant/Cafe,Lalitpur,Lagankhel,65710,Cash,40640,Biweekly,8 AM - 8 PM,290,2024-04-08,TRUE
+476,Departmental Store 476,Departmental Store,Lalitpur,Lagankhel,244341,15 Days,155792,Alternate Day,7 AM - 9 PM,467,2025-05-02,TRUE
+477,Convenience Store 477,Convenience Store,Lalitpur,Kumaripati,80143,15 Days,89037,Alternate Day,6 AM - 10 PM,322,2021-12-02,TRUE
+478,Supermarket 478,Supermarket,Lalitpur,Ekantakuna,209430,15 Days,326716,Daily,7 AM - 9 PM,288,2022-08-28,TRUE
+479,General Store 479,General Store,Lalitpur,Ekantakuna,38019,7 Days,10792,Weekly,8 AM - 8 PM,481,2025-04-14,TRUE
+480,General Store 480,General Store,Lalitpur,Sanepa,67466,Cash,8292,Weekly,8 AM - 8 PM,337,2022-02-25,TRUE
+481,General Store 481,General Store,Lalitpur,Lagankhel,59791,Cash,5848,Weekly,8 AM - 8 PM,373,2023-03-12,TRUE
+482,Restaurant/Cafe 482,Restaurant/Cafe,Lalitpur,Ekantakuna,57292,7 Days,22456,Biweekly,8 AM - 8 PM,243,2021-10-25,TRUE
+483,Convenience Store 483,Convenience Store,Lalitpur,Kumaripati,109550,Cash,72254,Alternate Day,6 AM - 10 PM,313,2023-10-23,TRUE
+484,Departmental Store 484,Departmental Store,Lalitpur,Jhamsikhel,351004,15 Days,144547,Alternate Day,7 AM - 9 PM,279,2023-08-09,TRUE
+485,School Canteen 485,School Canteen,Lalitpur,Ekantakuna,87034,7 Days,37264,Weekly,8 AM - 8 PM,399,2024-01-20,TRUE
+486,School Canteen 486,School Canteen,Lalitpur,Jhamsikhel,69601,7 Days,27416,Weekly,8 AM - 8 PM,145,2024-02-26,TRUE
+487,General Store 487,General Store,Lalitpur,Kumaripati,32734,15 Days,7336,Weekly,8 AM - 8 PM,348,2021-07-03,TRUE
+488,Convenience Store 488,Convenience Store,Lalitpur,Sanepa,83576,Cash,38714,Alternate Day,6 AM - 10 PM,263,2021-03-22,TRUE
+489,Departmental Store 489,Departmental Store,Lalitpur,Ekantakuna,315189,15 Days,88478,Alternate Day,7 AM - 9 PM,300,2022-08-30,TRUE
+490,General Store 490,General Store,Lalitpur,Sanepa,67216,15 Days,13192,Weekly,8 AM - 8 PM,328,2023-06-14,TRUE
+491,Convenience Store 491,Convenience Store,Lalitpur,Ekantakuna,96335,7 Days,101998,Alternate Day,6 AM - 10 PM,461,2021-12-14,TRUE
+492,General Store 492,General Store,Lalitpur,Jhamsikhel,20717,Cash,18244,Weekly,8 AM - 8 PM,363,2023-09-30,TRUE
+493,Supermarket 493,Supermarket,Lalitpur,Kumaripati,239379,7 Days,397462,Daily,7 AM - 9 PM,148,2021-05-06,TRUE
+494,Restaurant/Cafe 494,Restaurant/Cafe,Lalitpur,Lagankhel,47526,Cash,42336,Biweekly,8 AM - 8 PM,113,2024-09-12,TRUE
+495,General Store 495,General Store,Lalitpur,Kumaripati,58218,7 Days,7132,Weekly,8 AM - 8 PM,67,2024-01-31,TRUE
+496,General Store 496,General Store,Lalitpur,Sanepa,33675,Cash,5960,Weekly,8 AM - 8 PM,353,2024-08-03,TRUE
+497,Convenience Store 497,Convenience Store,Lalitpur,Jhamsikhel,54922,7 Days,56290,Alternate Day,6 AM - 10 PM,121,2021-11-18,TRUE

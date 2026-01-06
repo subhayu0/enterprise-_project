@@ -1,0 +1,151 @@
+product_id,category,brand,product_type,product_name,mrp_npr,wholesale_price_npr,weight_grams,shelf_life_days,units_per_carton,popularity_score,is_imported
+1,Chocolates,Munch,Mini Pack,Munch Mini Pack,358,260,30,251,36,0.362,TRUE
+2,Chocolates,Munch,Box,Munch Box,468,388,43,279,12,0.56,TRUE
+3,Chocolates,Kit Kat,Mini Pack,Kit Kat Mini Pack,423,309,42,200,24,0.791,TRUE
+4,Chocolates,Waiwai Choco,Bar,Waiwai Choco Bar,58,45,79,349,24,0.447,FALSE
+5,Chocolates,Snickers,Mini Pack,Snickers Mini Pack,64,54,46,310,12,0.543,TRUE
+6,Chocolates,5 Star,Pack,5 Star Pack,397,334,28,193,24,0.306,TRUE
+7,Chocolates,Mars,Mini Pack,Mars Mini Pack,376,301,17,351,24,0.314,TRUE
+8,Chocolates,Dairy Milk,Mini Pack,Dairy Milk Mini Pack,59,47,15,181,48,0.762,TRUE
+9,Chocolates,Ferrero Rocher,Family Pack,Ferrero Rocher Family Pack,200,165,311,223,48,0.458,TRUE
+10,Chocolates,Perk,Mini Pack,Perk Mini Pack,199,149,33,261,48,0.443,TRUE
+11,Chocolates,Waiwai Choco,Mini Pack,Waiwai Choco Mini Pack,50,37,10,224,12,0.306,FALSE
+12,Chocolates,Perk,Bar,Perk Bar,145,101,27,318,12,0.592,TRUE
+13,Chocolates,Local Choco,Family Pack,Local Choco Family Pack,499,376,177,220,48,0.645,FALSE
+14,Chocolates,Waiwai Choco,Pack,Waiwai Choco Pack,42,29,81,330,36,0.43,FALSE
+15,Chocolates,Waiwai Choco,Box,Waiwai Choco Box,44,33,66,280,12,0.585,FALSE
+16,Chocolates,Toblerone,Pack,Toblerone Pack,264,194,28,206,24,0.584,TRUE
+17,Chocolates,Galaxy,Mini Pack,Galaxy Mini Pack,470,343,48,275,12,0.49,TRUE
+18,Chocolates,Mars,Family Pack,Mars Family Pack,416,328,320,322,12,0.381,TRUE
+19,Chocolates,Munch,Box,Munch Box,252,182,61,245,12,0.623,TRUE
+20,Chocolates,Toblerone,Mini Pack,Toblerone Mini Pack,37,27,39,263,48,0.653,TRUE
+21,Chocolates,Galaxy,Mini Pack,Galaxy Mini Pack,482,360,36,308,48,0.471,TRUE
+22,Chocolates,5 Star,Box,5 Star Box,368,266,28,334,12,0.494,TRUE
+23,Chocolates,Snickers,Pack,Snickers Pack,181,133,51,238,12,0.508,TRUE
+24,Chocolates,Mars,Bar,Mars Bar,327,276,31,231,24,0.401,TRUE
+25,Chocolates,Snickers,Bar,Snickers Bar,110,81,78,260,24,0.544,TRUE
+26,Chocolates,Waiwai Choco,Family Pack,Waiwai Choco Family Pack,233,194,275,326,48,0.358,FALSE
+27,Chocolates,Galaxy,Mini Pack,Galaxy Mini Pack,448,364,26,302,48,0.591,TRUE
+28,Chocolates,Toblerone,Mini Pack,Toblerone Mini Pack,107,85,25,318,48,0.634,TRUE
+29,Chocolates,Local Choco,Family Pack,Local Choco Family Pack,268,211,495,343,36,0.505,FALSE
+30,Chocolates,Mars,Mini Pack,Mars Mini Pack,498,400,48,307,12,0.675,TRUE
+31,Chips,Doritos,Small,Doritos Small,187,156,44,213,48,0.391,TRUE
+32,Chips,Doritos,Party Pack,Doritos Party Pack,69,50,67,120,12,0.686,TRUE
+33,Chips,Uncle Chips,Large,Uncle Chips Large,18,13,453,138,48,0.639,TRUE
+34,Chips,Cheetos,Small,Cheetos Small,161,133,17,232,48,0.614,TRUE
+35,Chips,Bingo,Large,Bingo Large,121,86,302,218,48,0.302,TRUE
+36,Chips,Kurkure,Medium,Kurkure Medium,63,48,90,180,48,0.753,TRUE
+37,Chips,Lays,Mini,Lays Mini,57,46,16,127,48,0.916,TRUE
+38,Chips,Lays,Party Pack,Lays Party Pack,196,148,41,238,24,0.773,TRUE
+39,Chips,Rara Chips,Mini,Rara Chips Mini,60,50,36,146,24,0.618,FALSE
+40,Chips,Lays,Party Pack,Lays Party Pack,120,92,80,188,48,0.85,TRUE
+41,Chips,Pringles,Small,Pringles Small,26,22,38,149,24,0.412,TRUE
+42,Chips,Pringles,Party Pack,Pringles Party Pack,46,38,65,232,36,0.687,TRUE
+43,Chips,Lays,Party Pack,Lays Party Pack,169,139,37,186,36,0.867,TRUE
+44,Chips,Rara Chips,Medium,Rara Chips Medium,76,59,81,143,36,0.568,FALSE
+45,Chips,Kurkure,Large,Kurkure Large,139,104,448,223,36,0.913,TRUE
+46,Chips,Wai Wai Chips,Medium,Wai Wai Chips Medium,108,79,62,143,36,0.333,FALSE
+47,Chips,Doritos,Party Pack,Doritos Party Pack,182,132,35,127,36,0.32,TRUE
+48,Chips,Wai Wai Chips,Party Pack,Wai Wai Chips Party Pack,107,76,82,206,12,0.314,FALSE
+49,Chips,Rara Chips,Medium,Rara Chips Medium,67,47,91,171,24,0.629,FALSE
+50,Chips,Uncle Chips,Small,Uncle Chips Small,17,13,14,227,24,0.483,TRUE
+51,Chips,Bingo,Large,Bingo Large,64,46,418,135,24,0.688,TRUE
+52,Chips,Pringles,Small,Pringles Small,129,95,35,211,12,0.31,TRUE
+53,Chips,Wai Wai Chips,Small,Wai Wai Chips Small,149,113,10,177,48,0.477,FALSE
+54,Chips,Rara Chips,Small,Rara Chips Small,126,100,48,180,12,0.563,FALSE
+55,Chips,Rara Chips,Mini,Rara Chips Mini,85,66,46,170,12,0.348,FALSE
+56,Chips,Uncle Chips,Small,Uncle Chips Small,103,85,14,235,24,0.49,TRUE
+57,Chips,Uncle Chips,Party Pack,Uncle Chips Party Pack,42,32,42,220,24,0.319,TRUE
+58,Chips,Uncle Chips,Party Pack,Uncle Chips Party Pack,43,31,38,129,12,0.501,TRUE
+59,Chips,Cheetos,Mini,Cheetos Mini,13,10,11,199,48,0.311,TRUE
+60,Chips,Bingo,Party Pack,Bingo Party Pack,187,146,52,152,36,0.624,TRUE
+61,Biscuits,Monaco,Mini Pack,Monaco Mini Pack,71,58,19,407,12,0.383,TRUE
+62,Biscuits,Good Day,Small Pack,Good Day Small Pack,39,29,17,329,24,0.454,TRUE
+63,Biscuits,Good Day,Family Pack,Good Day Family Pack,109,84,224,353,48,0.651,TRUE
+64,Biscuits,Britannia,Small Pack,Britannia Small Pack,142,108,44,431,48,0.696,TRUE
+65,Biscuits,Bourbon,Large Pack,Bourbon Large Pack,100,75,373,429,12,0.643,TRUE
+66,Biscuits,Hide & Seek,Small Pack,Hide & Seek Small Pack,27,21,26,525,48,0.514,TRUE
+67,Biscuits,Britannia,Large Pack,Britannia Large Pack,145,120,249,416,12,0.304,TRUE
+68,Biscuits,Tiger,Mini Pack,Tiger Mini Pack,13,9,40,445,36,0.68,TRUE
+69,Biscuits,Monaco,Small Pack,Monaco Small Pack,103,81,32,292,36,0.613,TRUE
+70,Biscuits,Monaco,Large Pack,Monaco Large Pack,146,114,312,372,36,0.655,TRUE
+71,Biscuits,Good Day,Family Pack,Good Day Family Pack,80,64,379,492,12,0.334,TRUE
+72,Biscuits,Oreo,Large Pack,Oreo Large Pack,141,116,343,361,12,0.724,TRUE
+73,Biscuits,Krackjack,Family Pack,Krackjack Family Pack,140,105,476,384,48,0.694,TRUE
+74,Biscuits,Bourbon,Large Pack,Bourbon Large Pack,23,18,316,421,24,0.47,TRUE
+75,Biscuits,Tiger,Family Pack,Tiger Family Pack,130,100,391,380,24,0.487,TRUE
+76,Biscuits,Bourbon,Mini Pack,Bourbon Mini Pack,65,53,12,240,24,0.533,TRUE
+77,Biscuits,Britannia,Family Pack,Britannia Family Pack,117,83,283,356,12,0.621,TRUE
+78,Biscuits,Monaco,Mini Pack,Monaco Mini Pack,122,102,46,491,36,0.401,TRUE
+79,Biscuits,Bourbon,Small Pack,Bourbon Small Pack,51,40,24,253,12,0.482,TRUE
+80,Biscuits,Krackjack,Large Pack,Krackjack Large Pack,7,5,479,251,48,0.68,TRUE
+81,Biscuits,Krackjack,Mini Pack,Krackjack Mini Pack,121,89,35,403,48,0.455,TRUE
+82,Biscuits,Good Day,Mini Pack,Good Day Mini Pack,105,88,36,431,12,0.579,TRUE
+83,Biscuits,Britannia,Small Pack,Britannia Small Pack,145,121,15,492,48,0.68,TRUE
+84,Biscuits,Monaco,Family Pack,Monaco Family Pack,14,11,400,481,36,0.318,TRUE
+85,Biscuits,Oreo,Small Pack,Oreo Small Pack,122,100,20,463,36,0.878,TRUE
+86,Biscuits,Britannia,Large Pack,Britannia Large Pack,63,52,254,337,12,0.466,TRUE
+87,Biscuits,Monaco,Mini Pack,Monaco Mini Pack,59,48,40,436,36,0.6,TRUE
+88,Biscuits,Monaco,Family Pack,Monaco Family Pack,57,47,294,322,12,0.396,TRUE
+89,Biscuits,Parle-G,Family Pack,Parle-G Family Pack,8,5,183,527,48,0.807,TRUE
+90,Biscuits,Hide & Seek,Large Pack,Hide & Seek Large Pack,122,100,203,507,24,0.687,TRUE
+91,Candies,Kopiko,Single,Kopiko Single,47,35,33,468,36,0.582,TRUE
+92,Candies,Eclairs,Small Pack,Eclairs Small Pack,64,44,43,533,36,0.555,TRUE
+93,Candies,Pulse,Jar,Pulse Jar,98,73,98,405,36,0.459,TRUE
+94,Candies,Pulse,Single,Pulse Single,5,4,75,377,12,0.637,TRUE
+95,Candies,Halls,Family Pack,Halls Family Pack,69,58,354,292,36,0.384,TRUE
+96,Candies,Pulse,Jar,Pulse Jar,23,16,94,334,48,0.356,TRUE
+97,Candies,Halls,Family Pack,Halls Family Pack,4,3,344,434,48,0.506,TRUE
+98,Candies,Alpenliebe,Single,Alpenliebe Single,51,36,61,244,12,0.371,TRUE
+99,Candies,Happydent,Single,Happydent Single,5,3,53,285,24,0.351,TRUE
+100,Candies,Kopiko,Small Pack,Kopiko Small Pack,47,37,39,478,48,0.363,TRUE
+101,Candies,Mentos,Small Pack,Mentos Small Pack,36,29,44,352,36,0.374,TRUE
+102,Candies,Mango Bite,Small Pack,Mango Bite Small Pack,14,11,33,317,24,0.588,TRUE
+103,Candies,Mango Bite,Jar,Mango Bite Jar,7,5,37,477,36,0.479,TRUE
+104,Candies,Pulse,Jar,Pulse Jar,64,47,93,267,12,0.526,TRUE
+105,Candies,Eclairs,Small Pack,Eclairs Small Pack,90,70,26,264,12,0.437,TRUE
+106,Candies,Halls,Small Pack,Halls Small Pack,67,53,45,385,24,0.515,TRUE
+107,Candies,Mango Bite,Family Pack,Mango Bite Family Pack,83,62,155,340,48,0.66,TRUE
+108,Candies,Alpenliebe,Jar,Alpenliebe Jar,56,43,52,468,12,0.303,TRUE
+109,Candies,Happydent,Small Pack,Happydent Small Pack,4,3,33,334,36,0.659,TRUE
+110,Candies,Pulse,Jar,Pulse Jar,31,23,43,275,24,0.345,TRUE
+111,Candies,Halls,Family Pack,Halls Family Pack,75,62,267,373,48,0.403,TRUE
+112,Candies,Happydent,Jar,Happydent Jar,62,52,27,442,12,0.491,TRUE
+113,Candies,Center Fresh,Small Pack,Center Fresh Small Pack,26,19,29,514,12,0.503,TRUE
+114,Candies,Mentos,Small Pack,Mentos Small Pack,14,10,20,532,12,0.673,TRUE
+115,Candies,Pulse,Single,Pulse Single,6,4,24,249,48,0.325,TRUE
+116,Candies,Alpenliebe,Single,Alpenliebe Single,40,32,92,340,36,0.604,TRUE
+117,Candies,Mango Bite,Small Pack,Mango Bite Small Pack,35,26,23,308,36,0.673,TRUE
+118,Candies,Kopiko,Small Pack,Kopiko Small Pack,76,57,49,240,48,0.589,TRUE
+119,Candies,Mango Bite,Jar,Mango Bite Jar,14,11,56,530,36,0.626,TRUE
+120,Candies,Halls,Single,Halls Single,42,31,91,535,24,0.476,TRUE
+121,Wafers,Top,Single,Top Single,47,36,34,242,12,0.531,TRUE
+122,Wafers,Bisk Farm,Family Pack,Bisk Farm Family Pack,75,58,253,283,36,0.55,TRUE
+123,Wafers,Top,Family Pack,Top Family Pack,60,45,260,194,48,0.548,TRUE
+124,Wafers,Top,Single,Top Single,47,38,74,334,48,0.357,TRUE
+125,Wafers,Sunfeast,Pack,Sunfeast Pack,14,11,57,276,36,0.515,TRUE
+126,Wafers,Dukes,Single,Dukes Single,97,76,48,194,12,0.516,TRUE
+127,Wafers,Dukes,Single,Dukes Single,11,7,55,294,36,0.517,TRUE
+128,Wafers,Top,Single,Top Single,29,21,57,253,36,0.391,TRUE
+129,Wafers,Sunfeast,Pack,Sunfeast Pack,116,83,81,320,12,0.34,TRUE
+130,Wafers,Dukes,Family Pack,Dukes Family Pack,85,60,282,247,48,0.669,TRUE
+131,Wafers,Sunfeast,Single,Sunfeast Single,101,76,70,316,48,0.595,TRUE
+132,Wafers,Bisk Farm,Pack,Bisk Farm Pack,20,15,40,225,48,0.366,TRUE
+133,Wafers,Bisk Farm,Single,Bisk Farm Single,72,53,59,294,36,0.543,TRUE
+134,Wafers,Bisk Farm,Single,Bisk Farm Single,18,13,45,236,36,0.433,TRUE
+135,Wafers,Dukes,Single,Dukes Single,99,82,26,309,24,0.439,TRUE
+136,Wafers,Top,Single,Top Single,52,36,73,358,36,0.371,TRUE
+137,Wafers,Dukes,Pack,Dukes Pack,97,72,82,208,24,0.411,TRUE
+138,Wafers,Dukes,Pack,Dukes Pack,94,73,68,260,24,0.523,TRUE
+139,Wafers,Dukes,Family Pack,Dukes Family Pack,70,50,406,250,24,0.424,TRUE
+140,Wafers,Top,Family Pack,Top Family Pack,65,54,307,211,12,0.376,TRUE
+141,Wafers,Monaco,Pack,Monaco Pack,25,19,20,197,36,0.61,TRUE
+142,Wafers,Sunfeast,Pack,Sunfeast Pack,101,77,70,345,12,0.362,TRUE
+143,Wafers,Monaco,Family Pack,Monaco Family Pack,112,91,311,189,36,0.463,TRUE
+144,Wafers,Dukes,Pack,Dukes Pack,16,12,76,244,48,0.389,TRUE
+145,Wafers,Top,Family Pack,Top Family Pack,81,57,200,246,36,0.561,TRUE
+146,Wafers,Sunfeast,Family Pack,Sunfeast Family Pack,105,89,269,211,48,0.623,TRUE
+147,Wafers,Dukes,Single,Dukes Single,63,46,67,234,24,0.335,TRUE
+148,Wafers,Bisk Farm,Family Pack,Bisk Farm Family Pack,94,66,185,304,24,0.557,TRUE
+149,Wafers,Sunfeast,Single,Sunfeast Single,56,44,21,190,36,0.445,TRUE
+150,Wafers,Dukes,Single,Dukes Single,46,35,72,316,48,0.418,TRUE
