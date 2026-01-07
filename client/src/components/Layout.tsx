@@ -18,6 +18,7 @@ const NAV_ITEMS = [
   { href: "/products", label: "Products & Stock", icon: Package },
   { href: "/retailers", label: "Retailers", icon: Store },
   { href: "/deliveries", label: "Delivery Performance", icon: Truck },
+  { href: "/routes", label: "/Route Performance", icon: BarChart3 },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
