@@ -145,6 +145,15 @@ export class DatabaseStorage implements IStorage {
       return scoreB - scoreA;
     });
 
+    // Revenue per zone (route)
+    const revenueByRoute = await db.select({
+      route: deliveries.route,
+      revenue: sum(orders.finalAmount)
+    })
+    .from(orders)
+    .innerJoin(deliveries, eq(orders.id, deliveries.orderId))
+    .groupBy(deliveries.route);
+
     return {
       totalRevenue: Number(revenue?.total || 0),
       totalOrders: Number(orderCount?.count || 0),
@@ -152,7 +161,11 @@ export class DatabaseStorage implements IStorage {
       onTimeDeliveryRate: Math.round(onTimeRate * 10) / 10,
       routeMetrics: processedRouteMetrics,
       bestRoute: sortedRoutes[0],
-      worstRoute: sortedRoutes[sortedRoutes.length - 1]
+      worstRoute: sortedRoutes[sortedRoutes.length - 1],
+      revenueByRoute: revenueByRoute.map(r => ({
+        route: r.route,
+        revenue: Number(r.revenue || 0)
+      }))
     };
   }
 }
