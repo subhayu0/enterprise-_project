@@ -66,7 +66,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-4 text-white shadow-xl relative overflow-hidden">
             <div className="absolute top-0 right-0 w-20 h-20 bg-white/5 rounded-full -mr-10 -mt-10 blur-xl"></div>
             <p className="text-xs font-medium text-gray-400 mb-1">Current Period</p>
-            <p className="font-display font-bold text-lg">Oct 2023</p>
+            <p className="font-display font-bold text-lg">Jan 2026</p>
             <div className="flex items-center gap-2 mt-2 text-xs text-green-400">
               <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
               Live Data
