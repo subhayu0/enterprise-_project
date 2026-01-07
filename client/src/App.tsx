@@ -9,7 +9,6 @@ import Products from "@/pages/Products";
 import Orders from "@/pages/Orders";
 import Retailers from "@/pages/Retailers";
 import Deliveries from "@/pages/Deliveries";
-import RoutesPage from "@/pages/Routes";
 
 function Router() {
   return (
@@ -19,7 +18,6 @@ function Router() {
       <Route path="/orders" component={Orders} />
       <Route path="/retailers" component={Retailers} />
       <Route path="/deliveries" component={Deliveries} />
-      <Route path="/routes" component={RoutesPage} />
       <Route component={NotFound} />
     </Switch>
   );
