@@ -71,13 +71,21 @@ export default function Orders() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-8">
         <Card className="hover-elevate">
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Total Orders</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">{orders?.length || 0}</div>
+          </CardContent>
+        </Card>
+        <Card className="hover-elevate border-blue-100 dark:border-blue-900 bg-blue-50/30 dark:bg-blue-900/10">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-blue-700 dark:text-blue-300 uppercase tracking-wider">Payments Done</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="text-2xl font-bold text-blue-700 dark:text-blue-400">{paidOrders.length}</div>
           </CardContent>
         </Card>
         <Card className="hover-elevate border-blue-100 dark:border-blue-900 bg-blue-50/30 dark:bg-blue-900/10">
