@@ -142,7 +142,7 @@ export default function Products() {
                     <div className="w-16 h-1.5 bg-gray-100 rounded-full overflow-hidden">
                       <div 
                         className="h-full bg-primary" 
-                        style={{ width: `${Math.min(Number(product.popularityScore) * 10, 100)}%` }}
+                        style={{ width: `${Math.min(Number(product.popularityScore) * 100, 100)}%` }}
                       />
                     </div>
                     <span className="text-xs text-muted-foreground">{product.popularityScore}</span>
