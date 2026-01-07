@@ -31,12 +31,12 @@ export default function Routes() {
   const { bestRoute, worstRoute, revenueByRoute } = stats as any || {};
 
   const routeCoverage = {
-    "Route A": "Thamel / New Road / Asan",
-    "Route B": "Chabahil / Boudha",
-    "Route C": "Kalanki / Kalimati",
-    "Route D": "Patan / Jawalakhel",
-    "Route E": "Bhaktapur / Thimi",
-    "Route F": "Sanepa / Jhamsikhel"
+    "Route A": "Thamel, New Road, Asan",
+    "Route B": "Chabahil, Boudha, Jorpati",
+    "Route C": "Kalanki, Kalimati, Balkhu",
+    "Route D": "Patan, Jawalakhel",
+    "Route E": "Bhaktapur, Thimi",
+    "Route F": "Sanepa, Jhamsikhel"
   };
 
   const chartData = (revenueByRoute || []).map((item: any) => ({
