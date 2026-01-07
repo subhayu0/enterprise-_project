@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { 
-  products, retailers, orders, orderItems, deliveries, inventory 
+  products, retailers, orders, orderItems, deliveries, inventory, routes 
 } from './schema';
 
 export const errorSchemas = {
@@ -93,6 +93,15 @@ export const api = {
       },
     },
   },
+  routes: {
+    list: {
+      method: 'GET' as const,
+      path: '/api/routes',
+      responses: {
+        200: z.array(z.custom<typeof routes.$inferSelect>()),
+      },
+    },
+  },
   stats: {
     summary: {
       method: 'GET' as const,
@@ -103,6 +112,9 @@ export const api = {
           totalOrders: z.number(),
           activeRetailers: z.number(),
           onTimeDeliveryRate: z.number(),
+          bestRoute: z.any().optional(),
+          worstRoute: z.any().optional(),
+          routeMetrics: z.array(z.any()),
         }),
       },
     },

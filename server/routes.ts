@@ -8,10 +8,6 @@ import path from "path";
 
 // Helper to parse CSV line
 function parseCSVLine(line: string): string[] {
-  // Simple parser that handles basic commas, not full quoted CSV spec for simplicity
-  // But given the data looks simple, standard split might work, 
-  // or we can use a regex to handle quoted fields if needed.
-  // The provided CSVs seem to be standard.
   return line.split(',').map(s => s.trim());
 }
 
@@ -24,7 +20,6 @@ async function seedData() {
     if (fs.existsSync(productsPath)) {
       const content = fs.readFileSync(productsPath, "utf-8");
       const lines = content.split('\n').filter(l => l.trim());
-      // Skip header
       for (let i = 1; i < lines.length; i++) {
         const cols = parseCSVLine(lines[i]);
         if (cols.length < 12) continue;
@@ -185,13 +180,28 @@ async function seedData() {
       console.log("Inventory seeded.");
     }
   } catch (e) { console.error("Error seeding inventory:", e); }
+
+  // 7. Route Optimization Data (Based on README)
+  try {
+    const routeData = [
+      { name: "Route A", coverage: "Thamel, New Road, Asan", avgTime: 96, onTimeRate: "0.65", deliveriesCount: 2472, fuelCostLevel: "Medium", bestTimeWindow: "7-10 AM" },
+      { name: "Route B", coverage: "Chabahil, Boudha, Jorpati", avgTime: 111, onTimeRate: "0.61", deliveriesCount: 2890, fuelCostLevel: "High", bestTimeWindow: "10-12 PM" },
+      { name: "Route C", coverage: "Kalanki, Kalimati, Balkhu", avgTime: 110, onTimeRate: "0.60", deliveriesCount: 3242, fuelCostLevel: "Medium", bestTimeWindow: "7-10 AM" },
+      { name: "Route D", coverage: "Patan, Jawalakhel", avgTime: 112, onTimeRate: "0.58", deliveriesCount: 2892, fuelCostLevel: "Medium", bestTimeWindow: "2-5 PM" },
+      { name: "Route E", coverage: "Bhaktapur, Thimi", avgTime: 126, onTimeRate: "0.55", deliveriesCount: 2945, fuelCostLevel: "Very High", bestTimeWindow: "2-5 PM" },
+      { name: "Route F", coverage: "Sanepa, Jhamsikhel", avgTime: 129, onTimeRate: "0.52", deliveriesCount: 3391, fuelCostLevel: "High", bestTimeWindow: "2-5 PM" },
+    ];
+    for (const route of routeData) {
+      await storage.insertRoute(route);
+    }
+    console.log("Routes seeded.");
+  } catch (e) { console.error("Error seeding routes:", e); }
 }
 
 export async function registerRoutes(
   httpServer: Server,
   app: Express
 ): Promise<Server> {
-  // Routes
   app.get(api.products.list.path, async (req, res) => {
     const data = await storage.getProducts();
     res.json(data);
@@ -240,12 +250,16 @@ export async function registerRoutes(
     res.json(data);
   });
 
+  app.get(api.routes.list.path, async (req, res) => {
+    const data = await storage.getRoutes();
+    res.json(data);
+  });
+
   app.get(api.stats.summary.path, async (req, res) => {
     const data = await storage.getStats();
     res.json(data);
   });
 
-  // Start seeding in background
   seedData();
 
   return httpServer;
