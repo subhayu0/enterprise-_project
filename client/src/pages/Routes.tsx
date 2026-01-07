@@ -28,6 +28,15 @@ export default function Routes() {
 
   const { bestRoute, worstRoute } = stats || {};
 
+  const routeCoverage = {
+    "Route A": "Thamel / New Road / Asan",
+    "Route B": "Chabahil / Boudha",
+    "Route C": "Kalanki / Kalimati",
+    "Route D": "Patan / Jawalakhel",
+    "Route E": "Bhaktapur / Thimi",
+    "Route F": "Sanepa / Jhamsikhel"
+  };
+
   return (
     <Layout>
       <div className="mb-8">
@@ -39,12 +48,17 @@ export default function Routes() {
         {/* Best Route */}
         {bestRoute && (
           <Card className="border-green-100 dark:border-green-900 overflow-hidden hover-elevate">
-            <CardHeader className="bg-green-50/50 dark:bg-green-900/10 border-b border-green-100 dark:border-green-900 flex flex-row items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
-                <TrendingUp className="text-green-600 w-5 h-5" />
-                <CardTitle className="text-green-900 dark:text-green-100">Best Route: {bestRoute.route}</CardTitle>
+            <CardHeader className="bg-green-50/50 dark:bg-green-900/10 border-b border-green-100 dark:border-green-900 flex flex-col items-start gap-1">
+              <div className="flex items-center justify-between w-full gap-2">
+                <div className="flex items-center gap-2">
+                  <TrendingUp className="text-green-600 w-5 h-5" />
+                  <CardTitle className="text-green-900 dark:text-green-100">Best Route: {bestRoute.route}</CardTitle>
+                </div>
+                <Badge variant="outline" className="bg-green-100 text-green-700 border-green-200">Efficient</Badge>
               </div>
-              <Badge variant="outline" className="bg-green-100 text-green-700 border-green-200">Efficient</Badge>
+              <p className="text-sm font-medium text-green-700/70 dark:text-green-300/70 ml-7">
+                {routeCoverage[bestRoute.route as keyof typeof routeCoverage]}
+              </p>
             </CardHeader>
             <CardContent className="pt-6 space-y-4">
               <div className="grid grid-cols-2 gap-4">
@@ -90,12 +104,17 @@ export default function Routes() {
         {/* Worst Route */}
         {worstRoute && (
           <Card className="border-red-100 dark:border-red-900 overflow-hidden hover-elevate">
-            <CardHeader className="bg-red-50/50 dark:bg-red-900/10 border-b border-red-100 dark:border-red-900 flex flex-row items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
-                <TrendingDown className="text-red-600 w-5 h-5" />
-                <CardTitle className="text-red-900 dark:text-red-100">Needs Optimization: {worstRoute.route}</CardTitle>
+            <CardHeader className="bg-red-50/50 dark:bg-red-900/10 border-b border-red-100 dark:border-red-900 flex flex-col items-start gap-1">
+              <div className="flex items-center justify-between w-full gap-2">
+                <div className="flex items-center gap-2">
+                  <TrendingDown className="text-red-600 w-5 h-5" />
+                  <CardTitle className="text-red-900 dark:text-red-100">Needs Optimization: {worstRoute.route}</CardTitle>
+                </div>
+                <Badge variant="outline" className="bg-red-100 text-red-700 border-red-200">Inefficient</Badge>
               </div>
-              <Badge variant="outline" className="bg-red-100 text-red-700 border-red-200">Inefficient</Badge>
+              <p className="text-sm font-medium text-red-700/70 dark:text-red-300/70 ml-7">
+                {routeCoverage[worstRoute.route as keyof typeof routeCoverage]}
+              </p>
             </CardHeader>
             <CardContent className="pt-6 space-y-4">
               <div className="grid grid-cols-2 gap-4">
