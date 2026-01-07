@@ -45,7 +45,11 @@ export class DatabaseStorage implements IStorage {
     return p;
   }
   async insertProduct(product: any): Promise<void> {
-    await db.insert(products).values(product).onConflictDoNothing();
+    const data = {
+      ...product,
+      unitCost: product.unitCost || (Number(product.wholesalePrice) * 0.7).toString()
+    };
+    await db.insert(products).values(data).onConflictDoNothing();
   }
 
   // Retailers

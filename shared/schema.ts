@@ -16,6 +16,7 @@ export const products = pgTable("products", {
   unitsPerCarton: integer("units_per_carton").notNull(),
   popularityScore: decimal("popularity_score").notNull(),
   isImported: boolean("is_imported").notNull(),
+  unitCost: decimal("unit_cost_npr"),
 });
 
 // 2. Retailers (from retail_outlets.csv)
