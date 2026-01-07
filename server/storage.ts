@@ -1,7 +1,7 @@
 import { db } from "./db";
 import {
-  products, retailers, orders, orderItems, deliveries, inventory,
-  type Product, type Retailer, type Order, type OrderItem, type Delivery, type Inventory
+  products, retailers, orders, orderItems, deliveries, inventory, routes,
+  type Product, type Retailer, type Order, type OrderItem, type Delivery, type Inventory, type Route, type InsertRoute
 } from "@shared/schema";
 import { eq, desc, count, sum, sql } from "drizzle-orm";
 
@@ -30,6 +30,10 @@ export interface IStorage {
   // Inventory
   getInventory(): Promise<Inventory[]>;
   insertInventory(inv: any): Promise<void>;
+
+  // Routes
+  getRoutes(): Promise<Route[]>;
+  insertRoute(route: InsertRoute): Promise<void>;
 
   // Stats
   getStats(): Promise<any>;
@@ -98,6 +102,14 @@ export class DatabaseStorage implements IStorage {
     await db.insert(inventory).values(inv).onConflictDoNothing();
   }
 
+  // Routes
+  async getRoutes(): Promise<Route[]> {
+    return await db.select().from(routes);
+  }
+  async insertRoute(route: InsertRoute): Promise<void> {
+    await db.insert(routes).values(route).onConflictDoNothing();
+  }
+
   // Stats
   async getStats(): Promise<any> {
     const [revenue] = await db.select({ total: sum(orders.finalAmount) }).from(orders);
@@ -116,20 +128,31 @@ export class DatabaseStorage implements IStorage {
       total: count(),
       onTime: sql<number>`count(*) filter (where ${deliveries.onTimeDelivery} = true)`,
       avgRating: sql<number>`avg(${deliveries.deliveryRating})`,
-      avgTravelTime: sql<number>`avg(${deliveries.travelTimeMinutes})`,
+      avgTravelTime: sql<number>`avg(${deliveries.totalTimeMinutes})`,
     }).from(deliveries).groupBy(deliveries.route);
+
+    const processedRouteMetrics = routeMetrics.map(r => ({
+      ...r,
+      onTimeRate: r.total > 0 ? Math.round((Number(r.onTime) / Number(r.total)) * 100) : 0,
+      avgRating: Math.round(Number(r.avgRating || 0) * 10) / 10,
+      avgTravelTime: Math.round(Number(r.avgTravelTime || 0))
+    }));
+
+    // Identify best and worst routes based on on-time rate and rating
+    const sortedRoutes = [...processedRouteMetrics].sort((a, b) => {
+      const scoreA = (a.onTimeRate * 0.7) + (a.avgRating * 2 * 0.3);
+      const scoreB = (b.onTimeRate * 0.7) + (b.avgRating * 2 * 0.3);
+      return scoreB - scoreA;
+    });
 
     return {
       totalRevenue: Number(revenue?.total || 0),
       totalOrders: Number(orderCount?.count || 0),
       activeRetailers: Number(retailerCount?.count || 0),
       onTimeDeliveryRate: Math.round(onTimeRate * 10) / 10,
-      routeMetrics: routeMetrics.map(r => ({
-        ...r,
-        onTimeRate: r.total > 0 ? Math.round((Number(r.onTime) / Number(r.total)) * 100) : 0,
-        avgRating: Math.round(Number(r.avgRating || 0) * 10) / 10,
-        avgTravelTime: Math.round(Number(r.avgTravelTime || 0))
-      }))
+      routeMetrics: processedRouteMetrics,
+      bestRoute: sortedRoutes[0],
+      worstRoute: sortedRoutes[sortedRoutes.length - 1]
     };
   }
 }
