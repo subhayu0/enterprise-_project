@@ -119,7 +119,7 @@ export default function Products() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {productsWithStock.slice(0, 20).map((product) => (
+            {productsWithStock.map((product) => (
               <TableRow key={product.id} className="hover:bg-muted/30">
                 <TableCell className="font-medium">{product.productName}</TableCell>
                 <TableCell>{product.category}</TableCell>
