@@ -113,7 +113,6 @@ export default function Products() {
               <TableHead>Category</TableHead>
               <TableHead>Price (NPR)</TableHead>
               <TableHead>Wholesale</TableHead>
-              <TableHead>Est. Profit</TableHead>
               <TableHead>Stock</TableHead>
               <TableHead>Status</TableHead>
               <TableHead className="text-right">Popularity</TableHead>
@@ -126,11 +125,6 @@ export default function Products() {
                 <TableCell>{product.category}</TableCell>
                 <TableCell>{Number(product.mrp).toLocaleString()}</TableCell>
                 <TableCell>{Number(product.wholesalePrice).toLocaleString()}</TableCell>
-                <TableCell>
-                  <span className={`font-medium ${(Number(product.mrp) - Number(product.unitCost || 0)) > 0 ? 'text-green-600' : 'text-red-600'}`}>
-                    NPR {(Number(product.mrp) - Number(product.unitCost || 0)).toLocaleString()}
-                  </span>
-                </TableCell>
                 <TableCell>{product.stock} units</TableCell>
                 <TableCell>
                   <span className={`px-2 py-0.5 rounded-full text-xs font-medium border ${
