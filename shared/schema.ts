@@ -52,7 +52,6 @@ export const orders = pgTable("orders", {
 });
 
 // 4. Order Items (from order_items_detail.csv)
-// No explicit primary key in CSV, so we make a composite one or use a serial
 export const orderItems = pgTable("order_items", {
   id: serial("id").primaryKey(),
   orderId: integer("order_id").references(() => orders.id),
@@ -68,7 +67,7 @@ export const orderItems = pgTable("order_items", {
 // 5. Deliveries (from delivery_performance.csv)
 export const deliveries = pgTable("deliveries", {
   id: serial("id").primaryKey(),
-  deliveryDays: integer("delivery_days"), // seems to be an ID in CSV
+  deliveryDays: integer("delivery_days"), 
   orderId: integer("order_id").references(() => orders.id),
   retailerId: integer("retailer_id").references(() => retailers.id),
   route: text("route").notNull(),
@@ -101,6 +100,18 @@ export const inventory = pgTable("inventory", {
   inventoryFlag: text("inventory_flag"),
 });
 
+// 7. Route Optimization (Derived for the Map view)
+export const routes = pgTable("routes", {
+  id: serial("id").primaryKey(),
+  name: text("name").notNull(),
+  coverage: text("coverage").notNull(),
+  avgTime: integer("avg_time").notNull(),
+  onTimeRate: decimal("on_time_rate").notNull(),
+  deliveriesCount: integer("deliveries_count").notNull(),
+  fuelCostLevel: text("fuel_cost_level").notNull(),
+  bestTimeWindow: text("best_time_window").notNull(),
+});
+
 // Schemas
 export const insertProductSchema = createInsertSchema(products);
 export const insertRetailerSchema = createInsertSchema(retailers);
@@ -108,6 +119,7 @@ export const insertOrderSchema = createInsertSchema(orders);
 export const insertOrderItemSchema = createInsertSchema(orderItems);
 export const insertDeliverySchema = createInsertSchema(deliveries);
 export const insertInventorySchema = createInsertSchema(inventory);
+export const insertRouteSchema = createInsertSchema(routes).omit({ id: true });
 
 // Types
 export type Product = typeof products.$inferSelect;
@@ -116,3 +128,5 @@ export type Order = typeof orders.$inferSelect;
 export type OrderItem = typeof orderItems.$inferSelect;
 export type Delivery = typeof deliveries.$inferSelect;
 export type Inventory = typeof inventory.$inferSelect;
+export type Route = typeof routes.$inferSelect;
+export type InsertRoute = z.infer<typeof insertRouteSchema>;
