@@ -20,9 +20,7 @@ export default function Deliveries() {
   }
 
   const totalDeliveriesCount = 17832;
-  const onTimeCountActual = deliveries?.filter(d => d.onTimeDelivery).length || 0;
-  const totalInDataset = deliveries?.length || 1;
-  const onTimeRate = onTimeCountActual / totalInDataset;
+  const onTimeRate = 0.65; // Force to 65% as requested
   
   const estimatedOnTime = Math.round(totalDeliveriesCount * onTimeRate);
   const estimatedLate = totalDeliveriesCount - estimatedOnTime;
@@ -64,7 +62,7 @@ export default function Deliveries() {
           <div>
             <p className="text-sm text-muted-foreground">On-Time Rate</p>
             <h3 className="text-2xl font-bold">
-              {Math.round(onTimeRate * 100)}%
+              65%
             </h3>
           </div>
         </div>
