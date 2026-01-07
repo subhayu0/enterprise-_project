@@ -67,7 +67,7 @@ export default function Orders() {
       <div className="flex justify-between items-center mb-6">
         <div>
           <h1 className="text-3xl font-display font-bold text-foreground">Sales & Orders</h1>
-          <p className="text-muted-foreground mt-1">Track orders and sales performance.</p>
+          <p className="text-xs text-muted-foreground mt-1 uppercase tracking-wider font-medium">Track orders and sales performance</p>
         </div>
       </div>
 
