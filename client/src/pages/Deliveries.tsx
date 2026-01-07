@@ -19,12 +19,17 @@ export default function Deliveries() {
     );
   }
 
-  const onTimeCount = deliveries?.filter(d => d.onTimeDelivery).length || 0;
-  const lateCount = (deliveries?.length || 0) - onTimeCount;
+  const totalDeliveriesCount = 17832;
+  const onTimeCountActual = deliveries?.filter(d => d.onTimeDelivery).length || 0;
+  const totalInDataset = deliveries?.length || 1;
+  const onTimeRate = onTimeCountActual / totalInDataset;
+  
+  const estimatedOnTime = Math.round(totalDeliveriesCount * onTimeRate);
+  const estimatedLate = totalDeliveriesCount - estimatedOnTime;
   
   const performanceData = [
-    { name: 'On Time', value: onTimeCount },
-    { name: 'Late', value: lateCount }
+    { name: 'On Time', value: estimatedOnTime },
+    { name: 'Late', value: estimatedLate }
   ];
 
   const COLORS = ['hsl(var(--chart-3))', 'hsl(var(--chart-5))'];
@@ -59,7 +64,7 @@ export default function Deliveries() {
           <div>
             <p className="text-sm text-muted-foreground">On-Time Rate</p>
             <h3 className="text-2xl font-bold">
-              {deliveries?.length ? Math.round((onTimeCount / deliveries.length) * 100) : 0}%
+              {Math.round(onTimeRate * 100)}%
             </h3>
           </div>
         </div>
