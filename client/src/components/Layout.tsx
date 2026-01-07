@@ -7,7 +7,8 @@ import {
   Store, 
   BarChart3,
   Menu,
-  X
+  X,
+  MapPin
 } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -18,6 +19,7 @@ const NAV_ITEMS = [
   { href: "/products", label: "Products & Stock", icon: Package },
   { href: "/retailers", label: "Retailers", icon: Store },
   { href: "/deliveries", label: "Delivery Performance", icon: Truck },
+  { href: "/routes", label: "Route Analysis", icon: MapPin },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
