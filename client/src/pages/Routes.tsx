@@ -22,20 +22,10 @@ export default function Routes() {
 
   const routeMetrics = (stats as any)?.routeMetrics || [];
   
-  if (routeMetrics.length === 0) {
-    return (
-      <Layout>
-        <div className="p-8 text-center text-muted-foreground bg-card rounded-2xl border border-dashed border-border">
-          No route performance data available yet. Please ensure delivery data is seeded.
-        </div>
-      </Layout>
-    );
-  }
-
   // Best route: Highest on-time rate and rating
   const sortedByPerformance = [...routeMetrics].sort((a, b) => {
-    const scoreA = (Number(a.onTimeRate) * 0.7) + (Number(a.avgRating) * 2 * 0.3);
-    const scoreB = (Number(b.onTimeRate) * 0.7) + (Number(b.avgRating) * 2 * 0.3);
+    const scoreA = (a.onTimeRate * 0.7) + (a.avgRating * 2 * 0.3);
+    const scoreB = (b.onTimeRate * 0.7) + (b.avgRating * 2 * 0.3);
     return scoreB - scoreA;
   });
 
