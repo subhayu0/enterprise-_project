@@ -58,7 +58,9 @@ export default function Orders() {
 
   // Calculate pending payments
   const pendingOrders = orders?.filter(o => o.paymentStatus !== 'Paid') || [];
+  const paidOrders = orders?.filter(o => o.paymentStatus === 'Paid') || [];
   const totalPendingAmount = pendingOrders.reduce((sum, o) => sum + Number(o.finalAmount), 0);
+  const totalPaidAmount = paidOrders.reduce((sum, o) => sum + Number(o.finalAmount), 0);
 
   return (
     <Layout>
@@ -69,13 +71,21 @@ export default function Orders() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
         <Card className="hover-elevate">
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Total Orders</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-bold">{orders?.length || 0}</div>
+          </CardContent>
+        </Card>
+        <Card className="hover-elevate border-blue-100 dark:border-blue-900 bg-blue-50/30 dark:bg-blue-900/10">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-blue-700 dark:text-blue-300 uppercase tracking-wider">Paid Amount</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="text-2xl font-bold text-blue-700 dark:text-blue-400">Rs. {totalPaidAmount.toLocaleString()}</div>
           </CardContent>
         </Card>
         <Card className="hover-elevate border-rose-100 dark:border-rose-900 bg-rose-50/30 dark:bg-rose-900/10">
