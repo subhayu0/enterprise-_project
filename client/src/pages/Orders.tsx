@@ -56,16 +56,47 @@ export default function Orders() {
 
   const COLORS = ['hsl(var(--primary))', 'hsl(var(--accent))', 'hsl(var(--chart-3))', 'hsl(var(--chart-4))'];
 
+  // Calculate pending payments
+  const pendingOrders = orders?.filter(o => o.paymentStatus !== 'Paid') || [];
+  const totalPendingAmount = pendingOrders.reduce((sum, o) => sum + Number(o.finalAmount), 0);
+
   return (
     <Layout>
-      <div className="flex justify-between items-center">
+      <div className="flex justify-between items-center mb-6">
         <div>
           <h1 className="text-3xl font-display font-bold text-foreground">Sales & Orders</h1>
           <p className="text-muted-foreground mt-1">Track orders and sales performance.</p>
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <Card className="hover-elevate">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Total Orders</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="text-2xl font-bold">{orders?.length || 0}</div>
+          </CardContent>
+        </Card>
+        <Card className="hover-elevate border-rose-100 dark:border-rose-900 bg-rose-50/30 dark:bg-rose-900/10">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-rose-700 dark:text-rose-300 uppercase tracking-wider">Pending Payments</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="text-2xl font-bold text-rose-700 dark:text-rose-400">{pendingOrders.length}</div>
+          </CardContent>
+        </Card>
+        <Card className="hover-elevate border-rose-100 dark:border-rose-900 bg-rose-50/30 dark:bg-rose-900/10">
+          <CardHeader className="pb-2">
+            <CardTitle className="text-sm font-medium text-rose-700 dark:text-rose-300 uppercase tracking-wider">Unpaid Amount</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="text-2xl font-bold text-rose-700 dark:text-rose-400">Rs. {totalPendingAmount.toLocaleString()}</div>
+          </CardContent>
+        </Card>
+      </div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
         <Card className="shadow-sm border-border">
           <CardHeader>
             <CardTitle className="text-lg font-display">Order Status Distribution</CardTitle>
@@ -121,6 +152,50 @@ export default function Orders() {
             </ResponsiveContainer>
           </CardContent>
         </Card>
+      </div>
+
+      <div className="bg-card rounded-2xl border border-border shadow-sm overflow-hidden mb-8">
+        <div className="p-6 border-b border-border flex justify-between items-center">
+          <h3 className="text-lg font-bold font-display">Orders Awaiting Payment</h3>
+          <Badge variant="outline" className="bg-rose-50 text-rose-700 border-rose-200">
+            {pendingOrders.length} Pending
+          </Badge>
+        </div>
+        <Table>
+          <TableHeader className="bg-muted/50">
+            <TableRow>
+              <TableHead>Order ID</TableHead>
+              <TableHead>Date</TableHead>
+              <TableHead>Status</TableHead>
+              <TableHead>Retailer ID</TableHead>
+              <TableHead className="text-right">Amount (NPR)</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {pendingOrders.slice(0, 5).map((order) => (
+              <TableRow key={order.id} className="hover:bg-muted/30 transition-colors">
+                <TableCell className="font-medium">#{order.id}</TableCell>
+                <TableCell>{format(new Date(order.orderDate), "MMM d, yyyy")}</TableCell>
+                <TableCell>
+                  <span className="px-2.5 py-1 rounded-full text-xs font-medium border bg-amber-50 text-amber-700 border-amber-200">
+                    {order.status}
+                  </span>
+                </TableCell>
+                <TableCell>Retailer #{order.retailerId}</TableCell>
+                <TableCell className="text-right font-medium text-rose-600">
+                  {Number(order.finalAmount).toLocaleString()}
+                </TableCell>
+              </TableRow>
+            ))}
+            {pendingOrders.length === 0 && (
+              <TableRow>
+                <TableCell colSpan={5} className="text-center py-8 text-muted-foreground">
+                  No pending payments found.
+                </TableCell>
+              </TableRow>
+            )}
+          </TableBody>
+        </Table>
       </div>
 
       <div className="bg-card rounded-2xl border border-border shadow-sm overflow-hidden">
