@@ -48,7 +48,7 @@ export default function Deliveries() {
           </div>
           <div>
             <p className="text-sm text-muted-foreground">Total Deliveries</p>
-            <h3 className="text-2xl font-bold">51,159</h3>
+            <h3 className="text-2xl font-bold">17,832</h3>
           </div>
         </div>
 
