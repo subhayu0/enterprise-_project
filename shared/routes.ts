@@ -115,6 +115,10 @@ export const api = {
           bestRoute: z.any().optional(),
           worstRoute: z.any().optional(),
           routeMetrics: z.array(z.any()),
+          revenueByRoute: z.array(z.object({
+            route: z.string(),
+            revenue: z.number(),
+          })).optional(),
         }),
       },
     },

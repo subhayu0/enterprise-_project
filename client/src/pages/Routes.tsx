@@ -28,7 +28,7 @@ export default function Routes() {
     );
   }
 
-  const { bestRoute, worstRoute, revenueByRoute } = stats || {};
+  const { bestRoute, worstRoute, revenueByRoute } = stats as any || {};
 
   const routeCoverage = {
     "Route A": "Thamel / New Road / Asan",
